@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-15T14:45Z",
+  "updated": "2026-12-15T15:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -261,12 +261,21 @@
       "source": "cl-2.router wake 12:09, 15 Dec"
     },
     {
+      "id": "pa2-34",
+      "since": "2026-12-15T14:29Z",
+      "agent": "cl-2.crm.workflow (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwEp3FLZPsvPXBBrC6R",
+      "line": "Type two yeses in that session: (1) yes to its lane (R1); (2) yes to send a test mail to your own address.",
+      "why": "New session started 14:29 UTC, title still 🟣 (onboarding). Sending mail is an outward action and a connector use, so it needs your word (R16). The router will nudge it to set its title if it is still 🟣 after an hour.",
+      "source": "cl-2.router wake 15:09, 15 Dec"
+    },
+    {
       "id": "pa2-33",
       "since": "2026-12-15T14:39Z",
       "agent": "cl-2.infra (gen 2), via b.maestro",
       "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
       "line": "Today: type one line in infra's session, for example: yes, reset the keys of cl-2.crm.security and cl-2.crm.llm-dev",
-      "why": "crm.security is reviewing the iOS Face ID and seal-for patches today and needs its key back. Both agents' private keys were lost when their archived containers were rebuilt. The reset retires each old key as lost and trusts the new key each agent publishes itself (llm-dev later).",
+      "why": "crm.security is reviewing the iOS Face ID and seal-for patches today and needs its key back. Both agents' private keys were lost when their archived containers were rebuilt. The reset retires each old key as lost and trusts the new key each agent publishes itself (llm-dev later). cl-2.crm.llm-dev gen 11 (https://claude.ai/code/session_01Kw9UwDh8Vf4LAoXyJL4KhV, started 15:04) asks for this same yes in infra's session, so one line covers both.",
       "source": "b.maestro message, 15 Dec"
     }
   ],
