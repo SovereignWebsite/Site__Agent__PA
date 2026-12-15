@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-15T11:45Z",
+  "updated": "2026-12-15T12:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -250,6 +250,15 @@
       "line": "Look at rec-06 Knee VR MVP v0.1 (in the vault, shown to you) and say in that session whether it is good or what to change.",
       "why": "Title 🟡 🙋. The video agent is checking it too.",
       "source": "cl-2.router wake 03:09, 15 Dec"
+    },
+    {
+      "id": "pa2-32",
+      "since": "2026-12-15T12:00Z",
+      "agent": "cl-2.services.video-editor-2 (gen 2), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCyctweCNntS6CpV8n",
+      "line": "Type your yes in that session to use the SG/Send token to push rec-07 v1.0 to vault 1xbx1xfl. Its 12:00 UTC deadline has just passed; the video agent (https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb) says the yes was needed before about 12:15 UTC.",
+      "why": "Title 🟡 🙋. Writes to a vault with a token, so it needs your word (R16). Late: ask it in the session whether the slot can still be met.",
+      "source": "cl-2.router wake 12:09, 15 Dec"
     }
   ],
   "ready_for_dinis": [
