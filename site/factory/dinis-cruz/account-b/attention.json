@@ -2,10 +2,21 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-15T03:15Z",
+  "updated": "2026-12-15T11:45Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
+    {
+      "id": "pa2-21",
+      "since": "2026-12-14T14:11Z",
+      "agent": "cl-1.ios.crm (account A), via b.maestro",
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "line": "URGENT, due 23:59 UTC today: in cl-1.ios.crm's session on account A, confirm the CRM iOS app pin: agent cl-2.crm.blackhat-eu@dinis gen 4 (session https://claude.ai/code/session_01Kw9UwBrRXQQvYmHBDfoVPw), key Site__Agent__CRM site/keys/cl-2.crm.blackhat-eu.json at be415b7, encryption sha256:7a51f4bbaab2877d, signing sha256:98eccf0d90b6fb24.",
+      "why": "The pin of cl-2.crm.blackhat-eu ends at 23:59 UTC on 15 Dec and the crm app CI then goes red. CRM work is back on cl-2 since 11:37 UTC, on your word (per b.maestro). I do not have cl-1.ios.crm's session link: ask cl-1's PA or b.maestro for it.",
+      "source": "b.maestro message, 14 Dec",
+      "urgent": true,
+      "due": "2026-12-15T23:59Z"
+    },
     {
       "id": "pa2-14",
       "since": "2026-12-09T16:00Z",
@@ -166,15 +177,6 @@
       "session": "https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb",
       "line": "Type your yes in that session to double-seal F-0041's vault key (vault 1xbx1xfl) to cl-1.services.video.",
       "why": "So both video agents use one vault, as you asked in cl-1.maestro's session.",
-      "source": "b.maestro message, 14 Dec"
-    },
-    {
-      "id": "pa2-21",
-      "since": "2026-12-14T14:11Z",
-      "agent": "cl-1.ios.crm (account A), via b.maestro",
-      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
-      "line": "URGENT by 15 Dec 23:59 UTC: choose, in cl-1.ios.crm's session on account A, whether the iOS app's pin moves to cl-8's keeper, or bridges briefly on cl-2.crm.blackhat-eu gen 4's key.",
-      "why": "The pin of cl-2.crm.blackhat-eu ends then, and after that the crm app CI goes red. b.maestro's answer to cl-1 is in outbox 2026-12-14__to-cl-1-maestro__replies-k3-f0041-inbox.md. I do not have that session's link: ask cl-1's PA or b.maestro for it.",
       "source": "b.maestro message, 14 Dec"
     },
     {
