@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-16T00:35Z",
+  "updated": "2026-12-16T03:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -268,6 +268,15 @@
       "line": "Type your yes in that session for rec-09 generation, up to 1,500 ElevenLabs credits and 6 Higgsfield credits.",
       "why": "New 🟡 🙋 ask since my 15:15 update. It spends credits on paid tools, so it needs your yes with that cap. Same session as the rec-07 token ask (pa2-32).",
       "source": "cl-2.router wake 16:09, 15 Dec"
+    },
+    {
+      "id": "pa2-36",
+      "since": "2026-12-16T03:09Z",
+      "agent": "cl-2.services.video-editor-5, via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwBS3pyMCGy6YBh7Dqj",
+      "line": "Give your notes on rec-11 v0.1, or approve it, in that session.",
+      "why": "Title 🟡 🙋. The video agent has checked it clean.",
+      "source": "cl-2.router, 16 Dec 03:09"
     }
   ],
   "ready_for_dinis": [
