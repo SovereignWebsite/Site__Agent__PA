@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-17T17:15Z",
+  "updated": "2026-12-17T20:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -248,7 +248,7 @@
       "agent": "cl-2.crm.workflow (gen 1), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwEp3FLZPsvPXBBrC6R",
       "line": "Type your answers in that session: (1) yes to its lane (R1); (2) yes to send a test mail to your own address; (3) whether to convert F1 to F14 to the ChatGPT team's task format; (4) your browser key QR from the CRM You page.",
-      "why": "New session started 14:29 UTC, title still 🟣 (onboarding). Sending mail is an outward action and a connector use, so it needs your word (R16). The router will nudge it to set its title if it is still 🟣 after an hour. Title still 🟣 since 14:29 UTC; cl-2.router has nudged it (16:09).",
+      "why": "New session started 14:29 UTC, title still 🟣 (onboarding). Sending mail is an outward action and a connector use, so it needs your word (R16). The router will nudge it to set its title if it is still 🟣 after an hour. Title still 🟣 since 14:29 UTC; cl-2.router has nudged it (16:09). cl-2.crm.workflow is now gen 2 (below); gen 1 may be superseded, so some of these may have moved to gen 2 or been dropped: ask b.maestro or check gen 2 before answering.",
       "source": "cl-2.router wake 15:09, 15 Dec"
     },
     {
@@ -340,6 +340,15 @@
       "line": "Open that session: it needs your two domain changes (the AWS role and SW_ZONE_ID_WEB_ORG) and your line in infra's session (https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY).",
       "why": "Its title says 🟢 ▶️ but its summary needs you, so it may not stand out. Pointer only, from the summary; the infra line is not specified here, so read the session for the wording.",
       "source": "cl-2.router wake 17:09, 17 Dec"
+    },
+    {
+      "id": "pa2-44",
+      "since": "2026-12-17T20:09Z",
+      "agent": "cl-2.crm.workflow (gen 2), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
+      "line": "In that session, answer: may it set the o5nxkkwh owner key to your browser key (sha256:2213c192d92f5ada)? yes or no.",
+      "why": "New gen 2 session, title 🟢 💤 \"key in place, vaults open, waiting on Dinis\". Pointer only, from title and summary. The fingerprint is a public key fingerprint, not a secret.",
+      "source": "cl-2.router wake 20:09, 17 Dec"
     }
   ],
   "ready_for_dinis": [
