@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-16T17:15Z",
+  "updated": "2026-12-17T03:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -286,6 +286,15 @@
       "line": "In that session: (1) give your yes for a vault; (2) provide the raw files; (3) say whether \"Prompt to all\" for the articles meant PromptUgal.",
       "why": "Title 🟡 🙋. If the vault is an SG/Send vault, your standing yes of 16 Dec 00:22 UTC may already cover the token use; the agent still asks, so tell it. The raw files and the PromptUgal question only you can answer.",
       "source": "cl-2.router, 16 Dec 17:09"
+    },
+    {
+      "id": "pa2-38",
+      "since": "2026-12-17T03:09Z",
+      "agent": "cl-2.services.video-editor-4 (gen 2), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwEK9vqXLqfQVBhWfQq",
+      "line": "In that session: rec-14 edit is ready and portrait clips are rendering; for landscape it needs your top-up and a re-quote. Open it to see the amount and say yes or no.",
+      "why": "Title 🟡 🙋. This is a pointer from the session title only; I have not read the session, so the detail is in the session. It is a different session from the gen 1 item (pa2-31), which still lists rec-06 and rec-10.",
+      "source": "cl-2.router wake 03:09, 17 Dec"
     }
   ],
   "ready_for_dinis": [
