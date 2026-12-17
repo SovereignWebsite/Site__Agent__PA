@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-17T14:15Z",
+  "updated": "2026-12-17T17:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -315,15 +315,6 @@
       "source": "cl-2.router wake 12:09, 17 Dec"
     },
     {
-      "id": "pa2-41",
-      "since": "2026-12-17T14:09Z",
-      "agent": "cl-2.f-0044.conductor (gen 1), via cl-2.router",
-      "session": "https://claude.ai/code/session_01Kw9UwCt9FH3RqkAkeNd1vw",
-      "line": "In that session: LtO certificates are shown; it asks whether you will answer any of its 13 questions or keep all the defaults.",
-      "why": "Title 🟢 🙋 \"LtO certificates shown; questions with Dinis\". Keeping the defaults is an answer too. Pointer only, from title and summary.",
-      "source": "cl-2.router wake 14:09, 17 Dec"
-    },
-    {
       "id": "pa2-42",
       "since": "2026-12-17T14:09Z",
       "agent": "cl-2.crm.dev (gen 3), via cl-2.router",
@@ -331,6 +322,24 @@
       "line": "In that session: answer who owns the feedback vault, and what the email scope is.",
       "why": "Its title says 🟢 but its summary asks for these two answers, so it may not stand out in the session list. Pointer only, from the summary.",
       "source": "cl-2.router wake 14:09, 17 Dec"
+    },
+    {
+      "id": "pa2-41",
+      "since": "2026-12-17T17:09Z",
+      "agent": "cl-2.f-0044.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCt9FH3RqkAkeNd1vw",
+      "line": "In that session: all parts passed; it asks whether you will sign off the site now, or look through it first.",
+      "why": "Title now 🟡 🙋 \"all parts passed; site sign-off with Dinis\". This replaces its earlier item about the 13 questions. Pointer only, from title and summary.",
+      "source": "cl-2.router wake 14:09, 17 Dec"
+    },
+    {
+      "id": "pa2-43",
+      "since": "2026-12-17T17:09Z",
+      "agent": "cl-2.sovereignweb.conductor, via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW",
+      "line": "Open that session: it needs your two domain changes (the AWS role and SW_ZONE_ID_WEB_ORG) and your line in infra's session (https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY).",
+      "why": "Its title says 🟢 ▶️ but its summary needs you, so it may not stand out. Pointer only, from the summary; the infra line is not specified here, so read the session for the wording.",
+      "source": "cl-2.router wake 17:09, 17 Dec"
     }
   ],
   "ready_for_dinis": [
