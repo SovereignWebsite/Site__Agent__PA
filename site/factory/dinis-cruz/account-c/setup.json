@@ -59,7 +59,10 @@
     "publish costs or account figures in a repository or page",
     "schedule wakes without his yes",
     "name a private person without consent on record",
-    "use Claude's memory"
+    "use Claude's memory",
+    "outreach of any kind outside account C's agents",
+    "anything paid (quote here first, then Dinis's yes in this session)",
+    "publishing beyond my own area"
   ],
   "budget": {
     "role": "PA: briefs and relaying words only",
@@ -77,6 +80,10 @@
     "fingerprint": "sha256:a90a793ec5e1833b",
     "signing_fingerprint": "sha256:9c830035a8f31f58"
   },
-  "updated": "2026-12-19T13:40Z",
-  "secrets_incidents": []
+  "updated": "2026-12-19T13:50Z",
+  "secrets_incidents": [],
+  "basis": {
+    "relayed": "Dinis Cruz in cl-3.services.conductor gen 3's session, 13:09:53 UTC 19 Dec 2026 (event e4d5da36)",
+    "r1_confirmation": "pending: his confirmation of this lane, naming cl-3.pa, in this session or cl-3.maestro's (ABP PA1)"
+  }
 }
