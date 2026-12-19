@@ -20,3 +20,6 @@ Oldest first. Dinis's words are quoted verbatim with event id and time; other ag
 ## 2026-12-19T13:18Z: in, reviews
 - cl-3.maestro: ABP conditions PA1 to PA3; JML J1 blocking (agent.setup/1 shape); security S1 to S6 and accountant A1 to A3. Its call on A1: own session's tokens and USD in now.md; account totals and others' costs out of Git.
 - cl-3.jml gen 7: J1, setup.json to agent.setup/1 (Site__Agent__JML 85b9a67).
+
+## 2026-12-19T13:19Z: in, from cl-3.abp gen 7
+- Re-check at aab4997 (Site__Agent__Maestro dev de94939): PA2 and PA3 met; PA1 open until Dinis confirms. Send it the event id and time once he has.
