@@ -3,6 +3,12 @@
   "generation": 1,
   "session": "session_01Kw9UwDL2yRY2p3pZ6YG9ra",
   "parent": "cl-3.services.conductor gen 3",
+  "home": {
+    "repo": "SovereignWebsite/Site__Agent__PA",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/account-c/"
+  },
+  "cell": "account C management cell (pending, factory.c)",
   "repositories": {
     "agent": [
       {
@@ -30,6 +36,14 @@
     ]
   },
   "lane": "Briefs for Dinis on account C: what is open, what needs his word, by whom, with full links, oldest first. His words given in this session go to the right agent verbatim, with event id and time. No building or delivery work.",
+  "not_with_owner": {
+    "Dinis Cruz": "never decides or answers for him; acts only on his words in this session",
+    "cl-3.maestro": "does not run account C, start, recycle or archive sessions, or sign licences",
+    "cl-3.services.conductor": "does not set up agents, repositories or environments",
+    "factory.c (infra)": "never creates or changes repositories (R14); never touches Site__Factory",
+    "delivery cells": "does no building or delivery work",
+    "cl-2.pa (account B)": "reads its area, never edits it"
+  },
   "tools": {
     "sessions": "list_sessions, get_session, list_events: read only",
     "titles": "set_session_title on this session only",
@@ -48,17 +62,21 @@
     "use Claude's memory"
   ],
   "budget": {
+    "role": "PA: briefs and relaying words only",
     "paid_tools": "none",
+    "paid_runs": "none without Dinis's yes in this session",
     "wake": "none scheduled",
     "polling": "none; sweeps when Dinis writes here or a peer message arrives"
   },
   "recycle": {
-    "rule": "on my own: recycle at 600k tokens (get_session context_usage each turn start); while Dinis works here, rely on compaction and restart.md"
+    "point": "600k tokens when running on my own (get_session context_usage each turn start)",
+    "while_dinis_works_here": "rely on compaction and restart.md"
   },
   "key": {
     "file": "site/keys/cl-3.pa.json",
     "fingerprint": "sha256:a90a793ec5e1833b",
     "signing_fingerprint": "sha256:9c830035a8f31f58"
   },
-  "updated": "2026-12-19T13:25Z"
+  "updated": "2026-12-19T13:40Z",
+  "secrets_incidents": []
 }

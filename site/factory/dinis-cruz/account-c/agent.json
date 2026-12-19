@@ -13,8 +13,8 @@
   "started": "2026-12-19T13:16Z, on Dinis's words in the conductor's session, 13:09:53 UTC 19 Dec 2026 (event e4d5da36)",
   "key": "site/keys/cl-3.pa.json (fingerprint sha256:a90a793ec5e1833b, signing sha256:9c830035a8f31f58)",
   "home": "SovereignWebsite/Site__Agent__PA, area site/factory/dinis-cruz/account-c/",
-  "cell": "account C's management cell, to be named by cl-3.maestro",
+  "cell": "account C management cell (pending, factory.c)",
   "state": "waiting for licence",
-  "licence": "none held yet; questions to cl-3.maestro@dinis",
-  "updated": "2026-12-19T13:25Z"
+  "licence": "round open (Site__Agent__Maestro account-c/licence/cl-3.pa/round.json, c1e57b9); questions to cl-3.maestro@dinis",
+  "updated": "2026-12-19T13:40Z"
 }

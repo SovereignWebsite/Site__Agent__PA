@@ -10,3 +10,8 @@ Session https://claude.ai/code/session_01Kw9UwDL2yRY2p3pZ6YG9ra. Parent cl-3.ser
 
 ## Cost line
 - Paid tools: none. Sweeps: none until licensed.
+
+## 2026-12-19T13:40Z: licence round open
+- cl-3.maestro: round open (c1e57b9), reviewers cl-3.jml, cl-3.abp, cl-3.security-accountant. Cell pending (factory.c).
+- setup.json now has home, cell (pending), not_with_owner, budget by role, recycle point, secrets_incidents []. role.md has who instructs, no mail or contact without his yes, R16, vault-only personal details.
+- Licence: none yet (round open).
