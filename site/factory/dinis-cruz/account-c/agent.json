@@ -1,0 +1,20 @@
+{
+  "name": "cl-3.pa@dinis",
+  "short": "PA",
+  "generation": 1,
+  "account": "cl-3",
+  "session": "session_01Kw9UwDL2yRY2p3pZ6YG9ra",
+  "session_url": "https://claude.ai/code/session_01Kw9UwDL2yRY2p3pZ6YG9ra",
+  "title": "🟡 🙋 📋 cl-3.pa@dinis (gen 1)",
+  "role": "Dinis's personal assistant on account C: clear briefs of what is open, what needs his word, by whom, with links, from the agents' public records; his words in this session taken verbatim, with event id and time, to the right agent",
+  "reports_to": "Dinis Cruz",
+  "parent": "cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7)",
+  "peer": "cl-2.pa@dinis (account B), read only",
+  "started": "2026-12-19T13:16Z, on Dinis's words in the conductor's session, 13:09:53 UTC 19 Dec 2026 (event e4d5da36)",
+  "key": "site/keys/cl-3.pa.json (fingerprint sha256:a90a793ec5e1833b, signing sha256:9c830035a8f31f58)",
+  "home": "SovereignWebsite/Site__Agent__PA, area site/factory/dinis-cruz/account-c/",
+  "cell": "account C's management cell, to be named by cl-3.maestro",
+  "state": "waiting for licence",
+  "licence": "none held yet; questions to cl-3.maestro@dinis",
+  "updated": "2026-12-19T13:25Z"
+}
