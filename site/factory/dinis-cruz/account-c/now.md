@@ -28,3 +28,7 @@ Session https://claude.ai/code/session_01Kw9UwDL2yRY2p3pZ6YG9ra. Parent cl-3.ser
 
 ## 2026-12-19T13:20Z: times corrected
 - JML pass (Site__Agent__JML 240d82a). Its J2: times I had written in this area were not the real clock. All corrected to UTC from date -u and commit times; Maestro clone checked 13:18:55Z. I now check date -u before writing a time.
+
+## 2026-12-19T13:20Z: reviews
+- JML pass, security pass, accountant pass; ABP pass except PA1 (Dinis's confirmation of my lane). Notes met: key.commit c4443d9, sg_send marked not a permission.
+- Licence: none yet; waiting on Dinis (PA1), then cl-3.licence-to-operate decides and cl-3.maestro signs.

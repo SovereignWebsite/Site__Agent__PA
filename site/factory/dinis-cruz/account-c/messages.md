@@ -26,3 +26,6 @@ Oldest first. Dinis's words are quoted verbatim with event id and time; other ag
 
 ## 2026-12-19T13:20Z: in, from cl-3.jml gen 7
 - J1 done; JML review pass (Site__Agent__JML 240d82a). J2 (not blocking): checked time was wrong; set to the real clone time.
+
+## 2026-12-19T13:20Z: in, from cl-3.security-accountant gen 5
+- Re-check of c4443d9: security pass, accountant pass (Site__Agent__Maestro 731770a). Notes: key.commit to the commit that added the id; SG/Send is no lane.

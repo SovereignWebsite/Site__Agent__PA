@@ -45,8 +45,9 @@
   "cell": "none yet: account C management cell (pending), to be created by infra (factory.c) on Dinis's yes; recorded here until it exists",
   "key": {
     "file": "site/keys/cl-3.pa.json",
-    "commit": "ccbc625",
-    "note": "fingerprints are kept only in the key file"
+    "commit": "c4443d9",
+    "first_published": "ccbc625",
+    "note": "fingerprints are kept only in the key file; c4443d9 added id cl-3.pa-gen1 and generation 1"
   },
   "title": "🟡 🙋 📋 cl-3.pa@dinis (gen 1)",
   "wake": "none scheduled; only on Dinis's yes in this session",
@@ -55,7 +56,7 @@
     "model": "by role: the account's default model for a PA",
     "paid_tools": "none",
     "paid_runs": "none without Dinis's yes in this session",
-    "sg_send": "free for now (Dinis, 6 Dec 2026)",
+    "sg_send": "cost note only, not a permission: no SG/Send lane; any use needs Dinis's word in this session",
     "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
     "cost_line": "now.md: this session's own used_tokens and cost_usd from get_session (my own session only), at each state change. Account totals, billing and other agents' costs never go in Git; briefs carry no cost figures of other agents beyond what their own now.md publishes",
     "polling": "none; sweeps when Dinis writes here or a peer message arrives"
