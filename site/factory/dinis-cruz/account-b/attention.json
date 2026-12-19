@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-18T20:15Z",
+  "updated": "2026-12-19T00:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -351,21 +351,21 @@
       "source": "cl-2.router wake 17:09, 17 Dec"
     },
     {
-      "id": "pa2-45",
-      "since": "2026-12-18T20:09Z",
-      "agent": "cl-2.services.video-editor-4 (gen 3), via cl-2.router",
-      "session": "https://claude.ai/code/session_01Kw9UwBgYhrRbgSGHpWyrv6",
-      "line": "Answer in that session: shall it push v0.2, with your face in it, to vault 1xbx1xfl?",
-      "why": "Title 🟡 🙋. Your standing SG/Send token yes covers the token, but not whether your own likeness goes into a vault; that is your call, and more so if the vault is the public one. Pointer only.",
-      "source": "cl-2.router wake 20:09, 18 Dec"
-    },
-    {
       "id": "pa2-46",
       "since": "2026-12-18T20:09Z",
       "agent": "cl-2.crm.workflow (gen 2), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
       "line": "Answer in that session: may it post a short \"landed in v0.1.314\" comment on the ChatGPT team's PRs #3, #13, #14 and #15?",
       "why": "Posting on another team's PRs is an outward action. Title 🟢, so it may not stand out. Same session as the owner-key question (pa2-44). Pointer only.",
+      "source": "cl-2.router wake 20:09, 18 Dec"
+    },
+    {
+      "id": "pa2-45",
+      "since": "2026-12-19T00:09Z",
+      "agent": "cl-2.services.video-editor-4 (gen 3), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwBgYhrRbgSGHpWyrv6",
+      "line": "Look at the rec-16 v0.3 opening (first 40 s, with you) and say in that session whether it works, so it can render the full v0.3.",
+      "why": "Replaces the earlier ask about pushing v0.2 with your face in it to vault 1xbx1xfl. Title 🟡 🙋 \"rec-16: v0.3 opening (first 40 s) with Dinis\". Pointer only, from title and summary.",
       "source": "cl-2.router wake 20:09, 18 Dec"
     }
   ],
