@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-19T00:15Z",
+  "updated": "2026-12-19T04:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -367,6 +367,15 @@
       "line": "Look at the rec-16 v0.3 opening (first 40 s, with you) and say in that session whether it works, so it can render the full v0.3.",
       "why": "Replaces the earlier ask about pushing v0.2 with your face in it to vault 1xbx1xfl. Title 🟡 🙋 \"rec-16: v0.3 opening (first 40 s) with Dinis\". Pointer only, from title and summary.",
       "source": "cl-2.router wake 20:09, 18 Dec"
+    },
+    {
+      "id": "pa2-47",
+      "since": "2026-12-19T04:09Z",
+      "agent": "cl-2.services.video-editor-4 (gen 3), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwBgYhrRbgSGHpWyrv6",
+      "line": "Answer in that session: will you expire your SG/Send share with the rec-16 recordings? (Only you can: it is your share.)",
+      "why": "Title ⏳ idle, no 🙋, so it will not stand out in the session list. Not urgent, but the recordings are of you, so leaving the share open is a privacy choice. Same session as the rec-16 opening ask (pa2-45). Pointer only, from the summary.",
+      "source": "cl-2.router wake 04:09, 19 Dec"
     }
   ],
   "ready_for_dinis": [
