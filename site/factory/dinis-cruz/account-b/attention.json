@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-19T17:15Z",
+  "updated": "2026-12-20T03:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -388,11 +388,11 @@
     },
     {
       "id": "pa2-49",
-      "since": "2026-12-19T17:09Z",
+      "since": "2026-12-20T03:09Z",
       "agent": "cl-2.services.video-editor-4 (gen 4), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwFZj3wonwBXUufMZkf",
-      "line": "Answer in that session: do you have notes on the rec-22 (skeleton) and rec-23 (shoulder) v0.1 drafts, or shall it make them v1.0?",
-      "why": "Title 🟡 🙋 \"rec-22 and rec-23 v0.1 with Dinis; OCR running\". Gen 4 took over from gen 3. Pointer only, from title and summary.",
+      "line": "Answer in that session: shall it push rec-23 shoulder v1.0 to the vault and publish it through b.social?",
+      "why": "Replaces the earlier rec-22/rec-23 notes ask, which looks answered. Title says 🟢 but the summary needs you. The vault push is covered by your standing SG/Send yes of 16 Dec; publishing is your go, to be given in b.social's own session too (https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7). Pointer only, from the summary.",
       "source": "cl-2.router wake 17:09, 19 Dec"
     }
   ],
