@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-21T00:15Z",
+  "updated": "2026-12-21T08:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -356,7 +356,7 @@
       "agent": "cl-2.crm.workflow (gen 2), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
       "line": "Answer in that session: may it post a short \"landed in v0.1.314\" comment on the ChatGPT team's PRs #3, #13, #14 and #15?",
-      "why": "Posting on another team's PRs is an outward action. Title 🟢, so it may not stand out. Same session as the owner-key question (pa2-44). Pointer only.",
+      "why": "Posting on another team's PRs is an outward action. Title 🟢, so it may not stand out. Same session as the owner-key question (pa2-44). Pointer only. Update 21 Dec: the same session now also asks whether the team may create a test vault with made-up data on the service for the hosted checks (pa2-51).",
       "source": "cl-2.router wake 20:09, 18 Dec"
     },
     {
@@ -396,12 +396,21 @@
       "source": "cl-2.router wake 17:09, 19 Dec"
     },
     {
+      "id": "pa2-51",
+      "since": "2026-12-21T07:31Z",
+      "agent": "cl-2.crm.workflow (gen 2), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
+      "line": "Answer in that session: may the team create a test vault with made-up data on the service for the hosted checks?",
+      "why": "If it is an SG/Send vault, your standing yes of 16 Dec on SG/Send tokens may already cover it (the router pointed it there); made-up data means no private data is involved. Pointer only, from the summary.",
+      "source": "cl-2.router wake 08:09, 21 Dec"
+    },
+    {
       "id": "pa2-50",
-      "since": "2026-12-21T00:09Z",
+      "since": "2026-12-21T08:04Z",
       "agent": "cl-2.crm.dev (gen 4), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
-      "line": "Type your yes in infra's session (https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY) for rows 39, 38 and 40. The request comes from cl-2.crm.dev gen 4 (https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux).",
-      "why": "Its title is 🟢 ⏳; the summary says it needs your yes in infra's session for those three rows. I do not know what the rows are (probably infra's list of changes); read the crm.dev session for the detail. Pointer only, from the summary.",
+      "line": "Type your yes in infra's session (https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY) on the row 43 batch. Also needed from you: PR #14 step 2 and the hosted vault checks. Detail in cl-2.crm.dev gen 4's session (https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux).",
+      "why": "Updated 08:04 UTC: rows 38 to 43 passed the crm.security review, so the earlier rows 39, 38, 40 ask has become the row 43 batch. Pointer only, from the router's summary; I do not know what PR #14 step 2 or the hosted checks need from you.",
       "source": "cl-2.router wake 00:09, 21 Dec"
     }
   ],
