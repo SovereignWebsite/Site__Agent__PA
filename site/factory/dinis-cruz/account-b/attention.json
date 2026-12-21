@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-21T14:15Z",
+  "updated": "2026-12-21T15:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -392,17 +392,8 @@
       "agent": "cl-2.services.video-editor-4 (gen 4), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwFZj3wonwBXUufMZkf",
       "line": "Answer in that session: shall it push rec-23 shoulder v1.0 to the vault and publish it through b.social?",
-      "why": "Replaces the earlier rec-22/rec-23 notes ask, which looks answered. Title says 🟢 but the summary needs you. The vault push is covered by your standing SG/Send yes of 16 Dec; publishing is your go, to be given in b.social's own session too (https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7). Pointer only, from the summary. Update 21 Dec 14:09: editor-4 is handing over to gen 5; its rec-23 publish ask is still open (gen 4 session link above); ask b.maestro for gen 5's link if the gen 4 session is archived.",
+      "why": "Replaces the earlier rec-22/rec-23 notes ask, which looks answered. Title says 🟢 but the summary needs you. The vault push is covered by your standing SG/Send yes of 16 Dec; publishing is your go, to be given in b.social's own session too (https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7). Pointer only, from the summary. Update 21 Dec 14:09: editor-4 is handing over to gen 5; its rec-23 publish ask is still open (gen 4 session link above); ask b.maestro for gen 5's link if the gen 4 session is archived. Gen 5 now holds the session (https://claude.ai/code/session_01Kw9UwEJC8dXJAEiXFPvrvW); see the rec-26 item (pa2-55).",
       "source": "cl-2.router wake 17:09, 19 Dec"
-    },
-    {
-      "id": "pa2-50",
-      "since": "2026-12-21T08:04Z",
-      "agent": "cl-2.crm.dev (gen 4), via cl-2.router",
-      "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
-      "line": "Type your yes in infra's session (https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY) for rows 39 to 43, which are held for you. Hosted-check results are posted on PR #16 and #14. Detail in cl-2.crm.dev gen 4's session (https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux).",
-      "why": "crm.dev gen 4 is now 🟢 ⏸️ (paused, waiting for your yes). Pointer only, from the router's summary.",
-      "source": "cl-2.router wake 00:09, 21 Dec"
     },
     {
       "id": "pa2-51",
@@ -412,15 +403,6 @@
       "line": "Choose in that session, for the observatory: option 1 (live from GitHub Pages) or option 2 (written hourly into the vault)?",
       "why": "Replaces its earlier test-vault ask in the summary (the router says so). \"Observatory\" is new to my list; I do not know more than the two options in the summary. Pointer only.",
       "source": "cl-2.router wake 08:09, 21 Dec"
-    },
-    {
-      "id": "pa2-52",
-      "since": "2026-12-21T14:09Z",
-      "agent": "cl-2.f-0047.conductor (gen 1), via cl-2.router",
-      "session": "https://claude.ai/code/session_01Kw9UwDtFU1RWMKkrm8Jx3u",
-      "line": "Answer in that session: should it start the clinical reviewer and editor now, or wait until after your meeting?",
-      "why": "A timing choice only you can make. Pointer only, from the summary.",
-      "source": "cl-2.router wake 14:09, 21 Dec"
     },
     {
       "id": "pa2-53",
@@ -436,9 +418,36 @@
       "since": "2026-12-21T14:09Z",
       "agent": "cl-2.services.video-editor-2 (gen 3), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwBsFP95p8qaCRFu9bW",
-      "line": "In that session: confirm the web addresses for MyKneeScore and OmKneeHealth, and set up acemusic.ai access for music.",
-      "why": "The addresses are yours to confirm. The acemusic.ai access is a new account or credential, so it is yours to set up (R16); it may also belong in the costs briefing's subscription list, with no figures in the repository. Pointer only, from the summary.",
+      "line": "In that session: confirm the web addresses for MyKneeScore and OmKneeHealth, and set up acemusic.ai access for music. Also in that session (rec-29): send the link to the Wellington Hospital's LinkedIn post about the Tatler guide.",
+      "why": "The addresses are yours to confirm. The acemusic.ai access is a new account or credential, so it is yours to set up (R16); it may also belong in the costs briefing's subscription list, with no figures in the repository. Pointer only, from the summary. Title 🟡 🙋 since 15:09 UTC on 21 Dec.",
       "source": "cl-2.router wake 14:09, 21 Dec"
+    },
+    {
+      "id": "pa2-50",
+      "since": "2026-12-21T15:09Z",
+      "agent": "cl-2.crm.dev (gen 4), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+      "line": "Type your yes (in infra's session, https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY, unless the crm.dev session says otherwise) to stage patches 59c3236 and 2360a17 on c82afc7. Rows 44 and 45 passed review; rows 39 to 43 are held for you too. Detail in cl-2.crm.dev gen 4's session (https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux).",
+      "why": "Updated 15:09 UTC 21 Dec. I do not know where the yes for the new patches goes; the router's summary only says it needs your yes. Pointer only.",
+      "source": "cl-2.router wake 00:09, 21 Dec"
+    },
+    {
+      "id": "pa2-52",
+      "since": "2026-12-21T15:09Z",
+      "agent": "cl-2.f-0047.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwDtFU1RWMKkrm8Jx3u",
+      "line": "Answer in that session: are you happy for it to stay? (Its earlier question was whether to start the clinical reviewer and editor now or after your meeting; I cannot tell whether that is still open.)",
+      "why": "Its ask changed at 15:09 UTC. Pointer only, from the summary; read the session for what \"stay\" means.",
+      "source": "cl-2.router wake 14:09, 21 Dec"
+    },
+    {
+      "id": "pa2-55",
+      "since": "2026-12-21T15:09Z",
+      "agent": "cl-2.services.video-editor-4 (gen 5), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwEJC8dXJAEiXFPvrvW",
+      "line": "Answer in that session: rec-26 v0.1 is ready for review. Shall it make v1.0 as it is, or what would you like changed?",
+      "why": "Title 🟡 🙋. Gen 5 took over from gen 4. Pointer only, from the summary.",
+      "source": "cl-2.router wake 15:09, 21 Dec"
     }
   ],
   "ready_for_dinis": [
