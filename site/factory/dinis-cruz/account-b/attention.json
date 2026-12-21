@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-20T03:15Z",
+  "updated": "2026-12-21T00:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -320,7 +320,7 @@
       "agent": "cl-2.crm.dev (gen 3), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwB1YveT8Xh1yyoeKgr",
       "line": "In that session: answer who owns the feedback vault, and what the email scope is.",
-      "why": "Its title says 🟢 but its summary asks for these two answers, so it may not stand out in the session list. Pointer only, from the summary.",
+      "why": "Its title says 🟢 but its summary asks for these two answers, so it may not stand out in the session list. Pointer only, from the summary. Update 21 Dec: crm.dev is now gen 4 (https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux), so these gen 3 questions may be superseded; check gen 4.",
       "source": "cl-2.router wake 14:09, 17 Dec"
     },
     {
@@ -394,6 +394,15 @@
       "line": "Answer in that session: shall it push rec-23 shoulder v1.0 to the vault and publish it through b.social?",
       "why": "Replaces the earlier rec-22/rec-23 notes ask, which looks answered. Title says 🟢 but the summary needs you. The vault push is covered by your standing SG/Send yes of 16 Dec; publishing is your go, to be given in b.social's own session too (https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7). Pointer only, from the summary.",
       "source": "cl-2.router wake 17:09, 19 Dec"
+    },
+    {
+      "id": "pa2-50",
+      "since": "2026-12-21T00:09Z",
+      "agent": "cl-2.crm.dev (gen 4), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+      "line": "Type your yes in infra's session (https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY) for rows 39, 38 and 40. The request comes from cl-2.crm.dev gen 4 (https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux).",
+      "why": "Its title is 🟢 ⏳; the summary says it needs your yes in infra's session for those three rows. I do not know what the rows are (probably infra's list of changes); read the crm.dev session for the detail. Pointer only, from the summary.",
+      "source": "cl-2.router wake 00:09, 21 Dec"
     }
   ],
   "ready_for_dinis": [
