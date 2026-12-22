@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-22T17:15Z",
+  "updated": "2026-12-22T19:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -460,11 +460,11 @@
     },
     {
       "id": "pa2-57",
-      "since": "2026-12-22T17:09Z",
+      "since": "2026-12-22T19:09Z",
       "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
-      "line": "Answer via b.maestro (the conductor waits on you through it; b.maestro's session: https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x): may it take #128 now, without a licence?",
-      "why": "Title 🟢 ⏳ \"waits on Dinis via b.maestro\". Working without a Licence to Operate is a waiver of the licence rule, so only you can allow it; I take no side. I do not know what #128 is. Pointer only, from the summary.",
+      "line": "Answer in that session: is the proposed frequency for each review fine to start with? The proposal is in Issues__Send, branch cl-2/send-128, issues/send-128/work/README.md.",
+      "why": "The conductor has handed in #128 (PR 230, per its title). This replaces its question about taking #128 without a licence, which no longer shows; I cannot tell whether that was answered or dropped. Pointer only, from title and summary.",
       "source": "cl-2.router wake 17:09, 22 Dec"
     }
   ],
