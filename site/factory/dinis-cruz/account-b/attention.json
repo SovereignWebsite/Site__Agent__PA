@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-22T19:15Z",
+  "updated": "2026-12-23T11:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -466,6 +466,15 @@
       "line": "Answer in that session: is the proposed frequency for each review fine to start with? The proposal is in Issues__Send, branch cl-2/send-128, issues/send-128/work/README.md.",
       "why": "The conductor has handed in #128 (PR 230, per its title). This replaces its question about taking #128 without a licence, which no longer shows; I cannot tell whether that was answered or dropped. Pointer only, from title and summary.",
       "source": "cl-2.router wake 17:09, 22 Dec"
+    },
+    {
+      "id": "pa2-58",
+      "since": "2026-12-23T11:09Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "Answer in that session: may it upload one made-up 5 MB file to account B's test vault through the live Send page, then remove it?",
+      "why": "The router pointed it at your SG/Send standing yes of 16 Dec (create and push vaults), but it still asks, and uploading and removing through the live page may go beyond that yes. Made-up data only. Pointer only, from the summary.",
+      "source": "cl-2.router wake 11:09, 23 Dec"
     }
   ],
   "ready_for_dinis": [
