@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-23T20:15Z",
+  "updated": "2026-12-23T21:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -511,6 +511,15 @@
       "line": "In that session: shall it make the other five drawings the same way as Saturn?",
       "why": "Same session as its other asks (pa2-57 to pa2-60). Pointer only, from title and summary.",
       "source": "cl-2.router wake 20:10, 23 Dec"
+    },
+    {
+      "id": "pa2-63",
+      "since": "2026-12-23T21:10Z",
+      "agent": "cl-2.crm.dev (gen 4), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux",
+      "line": "Say yes or no in that session to building the CRM vault-link fix it recommends: two presses, \"Copy the key\" then \"Open the vault app\".",
+      "why": "It quotes about 5 to 8 USD and has not built it; it waits on your yes. Same session as the patches and rows ask (pa2-50). Pointer only, from title and summary.",
+      "source": "cl-2.router wake 21:10, 23 Dec"
     }
   ],
   "ready_for_dinis": [
