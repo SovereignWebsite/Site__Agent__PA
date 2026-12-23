@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-23T21:15Z",
+  "updated": "2026-12-23T22:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -450,15 +450,6 @@
       "source": "cl-2.router wake 15:09, 21 Dec"
     },
     {
-      "id": "pa2-56",
-      "since": "2026-12-21T18:09Z",
-      "agent": "cl-2.services.video-editor-6 (gen 1), via cl-2.router",
-      "session": "https://claude.ai/code/session_01Kw9UwEHbufYNgiHs9UuTet",
-      "line": "Answer in that session: is rec-27 good to go to v1.0, or do you have notes?",
-      "why": "Title 🟡 🙋. rec-30 v0.1 is still at check, so it is not yet for you. Pointer only, from the summary.",
-      "source": "cl-2.router wake 18:09, 21 Dec"
-    },
-    {
       "id": "pa2-57",
       "since": "2026-12-22T19:09Z",
       "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
@@ -520,6 +511,15 @@
       "line": "Say yes or no in that session to building the CRM vault-link fix it recommends: two presses, \"Copy the key\" then \"Open the vault app\".",
       "why": "It quotes about 5 to 8 USD and has not built it; it waits on your yes. Same session as the patches and rows ask (pa2-50). Pointer only, from title and summary.",
       "source": "cl-2.router wake 21:10, 23 Dec"
+    },
+    {
+      "id": "pa2-56",
+      "since": "2026-12-23T22:10Z",
+      "agent": "cl-2.services.video-editor-6 (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwEHbufYNgiHs9UuTet",
+      "line": "rec-27 and rec-30 are published. Give the video agent a day for their YouTube posts, in editor-6's session.",
+      "why": "The earlier rec-27 v1.0 question looks answered (router, from title and summary). The YouTube posts wait on the day you choose. Pointer only.",
+      "source": "cl-2.router wake 18:09, 21 Dec"
     }
   ],
   "ready_for_dinis": [
