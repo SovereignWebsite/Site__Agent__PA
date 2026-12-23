@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-23T16:15Z",
+  "updated": "2026-12-23T20:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -493,6 +493,24 @@
       "line": "In that session, answer three more: (1) the no-# scope; (2) the access key cost; (3) whether it may open PRs on Send's repositories.",
       "why": "Same session as the posting (pa2-59), review-frequency (pa2-57) and live-page upload (pa2-58) asks, so one visit covers all. \"no-# scope\" is the agent's own wording; I do not know what it means. Opening PRs on Send's repositories is an outward action and your word. Pointer only, from title and summary.",
       "source": "cl-2.router wake 16:10, 23 Dec"
+    },
+    {
+      "id": "pa2-61",
+      "since": "2026-12-23T20:10Z",
+      "agent": "cl-2.crm.chatgpt (gen 2), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwBUuDezv5Ww9L7uLzf",
+      "line": "Look at this one early. In that session, say whether the feedback snapshot published by mistake (commit 9e0225e) may stay in Site__Agent__CRM-ChatGPT's public history.",
+      "why": "Possible privacy exposure: a feedback snapshot may hold personal data, and it is in a public history now. I have not opened the snapshot, so I do not know what is in it. Removing it means rewriting history, which needs your word. Pointer only, from title and summary.",
+      "source": "cl-2.router wake 20:10, 23 Dec"
+    },
+    {
+      "id": "pa2-62",
+      "since": "2026-12-23T20:10Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "In that session: shall it make the other five drawings the same way as Saturn?",
+      "why": "Same session as its other asks (pa2-57 to pa2-60). Pointer only, from title and summary.",
+      "source": "cl-2.router wake 20:10, 23 Dec"
     }
   ],
   "ready_for_dinis": [
