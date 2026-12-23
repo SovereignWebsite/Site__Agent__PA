@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-23T11:15Z",
+  "updated": "2026-12-23T14:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -475,6 +475,15 @@
       "line": "Answer in that session: may it upload one made-up 5 MB file to account B's test vault through the live Send page, then remove it?",
       "why": "The router pointed it at your SG/Send standing yes of 16 Dec (create and push vaults), but it still asks, and uploading and removing through the live page may go beyond that yes. Made-up data only. Pointer only, from the summary.",
       "source": "cl-2.router wake 11:09, 23 Dec"
+    },
+    {
+      "id": "pa2-59",
+      "since": "2026-12-23T14:09Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "Watch the new film with voice in that session and say whether it may be posted, or what should change.",
+      "why": "Its title says \"film with voice ready for Dinis\". Posting is your go. Same session as the review-frequency (pa2-57) and live-page upload (pa2-58) asks. Pointer only, from title and summary.",
+      "source": "cl-2.router wake 14:09, 23 Dec"
     }
   ],
   "ready_for_dinis": [
