@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-24T10:15Z",
+  "updated": "2026-12-24T13:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -556,6 +556,15 @@
       "line": "In that session, answer its new question about a paid plan.",
       "why": "I do not know which plan or what it asks, so read the session. A paid plan is a spending decision, so it needs your word. It may also belong on the costs briefing, with no figures in the repository. Pointer only, from title and summary.",
       "source": "cl-2.router wake 10:10, 24 Dec"
+    },
+    {
+      "id": "pa2-68",
+      "since": "2026-12-24T13:10Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "In that session, look at its phone and computer pictures (Issues__Send send-387) and answer: should the Open and Keys pages get that look?",
+      "why": "Same session as its other asks. Pointer only, from title and summary.",
+      "source": "cl-2.router wake 13:10, 24 Dec"
     }
   ],
   "ready_for_dinis": [
