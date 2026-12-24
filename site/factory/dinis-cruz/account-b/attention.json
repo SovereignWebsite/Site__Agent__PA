@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-24T08:15Z",
+  "updated": "2026-12-24T10:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -472,7 +472,7 @@
       "since": "2026-12-23T14:09Z",
       "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
-      "line": "May the film \"One night only\" (v4) be posted? Also, carousels and six cards were waiting with the earlier film; say whether those may be posted, or what should change.",
+      "line": "Play the film \"One night only\" (v4) with sound, then say whether it may be posted. Also, carousels and six cards were waiting with the earlier film; say whether those may be posted, or what should change.",
       "why": "The router's latest summary names \"One night only\" (v4). I cannot tell whether the carousels and cards are still open. Posting is your go. Pointer only.",
       "source": "cl-2.router wake 14:09, 23 Dec"
     },
@@ -547,6 +547,15 @@
       "line": "Choose in that session: a name plus key (three words and six words), or one code (four words and six digits)?",
       "why": "A product choice only you can make; I do not know which use it is for, so read the session. Same session as its other asks. Pointer only.",
       "source": "cl-2.router wake 08:10, 24 Dec"
+    },
+    {
+      "id": "pa2-67",
+      "since": "2026-12-24T10:10Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "In that session, answer its new question about a paid plan.",
+      "why": "I do not know which plan or what it asks, so read the session. A paid plan is a spending decision, so it needs your word. It may also belong on the costs briefing, with no figures in the repository. Pointer only, from title and summary.",
+      "source": "cl-2.router wake 10:10, 24 Dec"
     }
   ],
   "ready_for_dinis": [
