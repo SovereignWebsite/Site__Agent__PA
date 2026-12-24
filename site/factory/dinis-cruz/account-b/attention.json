@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-24T06:15Z",
+  "updated": "2026-12-24T08:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -472,8 +472,8 @@
       "since": "2026-12-23T14:09Z",
       "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
-      "line": "Look at the film, carousels and six cards in that session and say whether they may be posted, or what should change.",
-      "why": "Its title now says \"film, carousels and six cards wait for Dinis\". Posting is your go. Pointer only, from title and summary.",
+      "line": "May the film \"One night only\" (v4) be posted? Also, carousels and six cards were waiting with the earlier film; say whether those may be posted, or what should change.",
+      "why": "The router's latest summary names \"One night only\" (v4). I cannot tell whether the carousels and cards are still open. Posting is your go. Pointer only.",
       "source": "cl-2.router wake 14:09, 23 Dec"
     },
     {
@@ -535,9 +535,18 @@
       "since": "2026-12-24T06:10Z",
       "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
       "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
-      "line": "In that session, watch the two short films (#372) and answer: should all six explaining films have the look of these two?",
-      "why": "Same session as its other asks (pa2-57 to pa2-60, pa2-62). Pointer only, from title and summary.",
+      "line": "Is the look of the four short films right for all six explaining films?",
+      "why": "Updated: there are now four short films (it was two, #372). Same session as its other asks. Pointer only, from title and summary.",
       "source": "cl-2.router wake 06:10, 24 Dec"
+    },
+    {
+      "id": "pa2-66",
+      "since": "2026-12-24T08:10Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "Choose in that session: a name plus key (three words and six words), or one code (four words and six digits)?",
+      "why": "A product choice only you can make; I do not know which use it is for, so read the session. Same session as its other asks. Pointer only.",
+      "source": "cl-2.router wake 08:10, 24 Dec"
     }
   ],
   "ready_for_dinis": [
