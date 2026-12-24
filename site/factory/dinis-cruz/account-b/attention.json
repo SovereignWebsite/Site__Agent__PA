@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-23T23:15Z",
+  "updated": "2026-12-24T06:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -529,6 +529,15 @@
       "line": "In that session, review rec-32 v0.1 (private): say what you would like changed, and which words you hear at 0:24.",
       "why": "Same session as the rec-26 item (pa2-55). Pointer only, from title and summary.",
       "source": "cl-2.router wake 23:10, 23 Dec"
+    },
+    {
+      "id": "pa2-65",
+      "since": "2026-12-24T06:10Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "In that session, watch the two short films (#372) and answer: should all six explaining films have the look of these two?",
+      "why": "Same session as its other asks (pa2-57 to pa2-60, pa2-62). Pointer only, from title and summary.",
+      "source": "cl-2.router wake 06:10, 24 Dec"
     }
   ],
   "ready_for_dinis": [
