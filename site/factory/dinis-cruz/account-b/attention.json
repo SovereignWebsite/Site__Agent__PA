@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-25T03:15Z",
+  "updated": "2026-12-25T04:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -583,6 +583,15 @@
       "line": "In that session, answer: may the two chat-password pages (#180) go live once a person has tried the chats and security has read them?",
       "why": "Publishing pages is your go. The yes is conditional on a person trying the chats and the security read, so check both have happened if you answer yes. Replaces its one-page WhatsApp ask. Pointer only, from title and summary.",
       "source": "cl-2.router wake 22:10, 24 Dec"
+    },
+    {
+      "id": "pa2-71",
+      "since": "2026-12-25T04:10Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "In that session, say who can try Send inside LinkedIn and WhatsApp on an iPhone and an Android phone (#430). Name a person only with their consent.",
+      "why": "The test needs people with phones, and the choice of who is yours. No private person is named without consent. The page go-live (pa2-69) depends on a person trying the chats. Pointer only, from title and summary.",
+      "source": "cl-2.router wake 04:10, 25 Dec"
     }
   ],
   "ready_for_dinis": [
