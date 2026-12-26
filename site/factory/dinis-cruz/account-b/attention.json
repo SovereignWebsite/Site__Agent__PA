@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-26T12:15Z",
+  "updated": "2026-12-26T14:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -646,6 +646,15 @@
       "line": "In that session, answer: may the media centre go live once cl-1 and security have passed it (#501, PR 506)?",
       "why": "A release is your go. The yes is conditional on both passes, so confirm them if you say yes. Pointer only, from title and summary.",
       "source": "cl-2.router wake 12:10, 26 Dec"
+    },
+    {
+      "id": "pa2-78",
+      "since": "2026-12-26T14:10Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "In that session, answer: will you make a Google account for tests and sign in with it once for about ten minutes (#511, PR 519)?",
+      "why": "Making an account and signing in is something only you can do. Do not give a password in chat; follow the session's own steps and check what access it will have (R16). Pointer only, from title and summary.",
+      "source": "cl-2.router wake 14:10, 26 Dec"
     }
   ],
   "ready_for_dinis": [
