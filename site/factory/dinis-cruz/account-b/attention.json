@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-25T20:15Z",
+  "updated": "2026-12-26T06:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -619,6 +619,15 @@
       "line": "In that session, answer: should the trial copy get an address of its own, such as try.send.sgit.ai (#311)?",
       "why": "A new web address is your choice and would need infra for the DNS. Pointer only, from title and summary.",
       "source": "cl-2.router wake 20:10, 25 Dec"
+    },
+    {
+      "id": "pa2-75",
+      "since": "2026-12-26T06:10Z",
+      "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+      "line": "In that session, read what it wants to do with the REST API page (#289, PR 479) and answer its question \"May I do that?\"",
+      "why": "The summary does not say what \"that\" is, so read it before answering. Pointer only, from title and summary.",
+      "source": "cl-2.router wake 06:10, 26 Dec"
     }
   ],
   "ready_for_dinis": [
