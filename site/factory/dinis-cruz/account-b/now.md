@@ -23,3 +23,6 @@ Session https://claude.ai/code/session_01Kw9UwCsNbyVtoENeqw376S. Parent b.maestr
 ## 2026-12-15T02:10Z: moved home
 - Home repository SovereignWebsite/Site__Agent__PA exists (infra, on Dinis's yes 01:48 UTC). Key published there alone (b94a1b4); area copied to site/factory/dinis-cruz/account-b/. Old area in Site__Agent__Maestro now a pointer.
 - Audo and PA repository items removed from the list (done).
+
+## 2026-12-27T02:11Z: compacted (auto)
+- Reloaded from restart.md, now.md, role.md, setup.json and attention.json. get_session showed 783,951 tokens used (threshold 784,000), taken as the last figure before compaction; the figure after is not yet reported.
