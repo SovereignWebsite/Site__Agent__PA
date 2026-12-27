@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-27T02:11Z",
+ "updated": "2026-12-27T04:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -662,7 +662,7 @@
    "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
    "line": "In that session, check the Portuguese in group A and groups 1 to 4 (Send in Portuguese, #560) and say whether it is good as it is.",
-   "why": "You are the one who can judge the Portuguese. Same session as its other asks. Pointer only, from title and summary.",
+   "why": "You are the one who can judge the Portuguese. Same session as its other asks. Pointer only, from title and summary. Since 27 Dec there are also 218 new sentences to read (PR 587), numbered in issues/send-581/work/cl-2.send.conductor/the-rest/sentences.md on Issues__Send; the agent says groups 1 to 3 are what people see most.",
    "source": "cl-2.router wake 21:10, 26 Dec"
   },
   {
@@ -682,6 +682,24 @@
    "line": "Yes, finish rec-36 and rec-37 as v1.0 with these fixes (or say what to change)",
    "why": "rec-36 and rec-37 v0.1 are in the vault; the editor asks before making v1.0 (from the session title and summary only)",
    "source": "cl-2.router 02:10 UTC 27 Dec"
+  },
+  {
+   "agent": "cl-2.send.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+   "since": "2026-12-27T04:10Z",
+   "source": "cl-2.router 04:10 UTC 27 Dec; read in the session",
+   "id": "pa2-83",
+   "line": "Answer in that session: a Portuguese browser is sent to the Portuguese page automatically, with a link back to English. Is that right, or should the page ask first?",
+   "why": "A choice about how the site behaves. It is how /pt/examples/ is built now (PR 588, not live)."
+  },
+  {
+   "agent": "cl-2.send.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+   "since": "2026-12-27T04:10Z",
+   "source": "cl-2.router 04:10 UTC 27 Dec; read in the session",
+   "id": "pa2-84",
+   "line": "Answer in that session: may v0.2.26 go live?",
+   "why": "The agent says it waits for your yes: the page 'The letters are the message' and the small language files passed review and security (as the agent reports; not checked by me)."
   }
  ],
  "ready_for_dinis": [
