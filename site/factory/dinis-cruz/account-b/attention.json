@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-27T04:11Z",
+ "updated": "2026-12-27T16:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -700,6 +700,15 @@
    "id": "pa2-84",
    "line": "Answer in that session: may v0.2.26 go live?",
    "why": "The agent says it waits for your yes: the page 'The letters are the message' and the small language files passed review and security (as the agent reports; not checked by me)."
+  },
+  {
+   "id": "pa2-85",
+   "since": "2026-12-27T16:09Z",
+   "agent": "cl-2.send.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+   "line": "Answer in that session: shall the clickable design for cards and the user area (610) be built, or do you want to see the ChatGPT account's proposal first?",
+   "why": "A design choice only you can make. Same session as its other asks. Pointer only, from title and summary.",
+   "source": "cl-2.router 16:09 UTC 27 Dec"
   }
  ],
  "ready_for_dinis": [
