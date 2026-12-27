@@ -2,7 +2,7 @@
   "schema": "pa.attention/0.2",
   "owner": "Dinis Cruz",
   "by": "cl-2.pa@dinis (gen 1)",
-  "updated": "2026-12-26T21:15Z",
+  "updated": "2026-12-27T01:15Z",
   "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
   "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
   "needs_dinis": [
@@ -522,15 +522,6 @@
       "source": "cl-2.router wake 18:09, 21 Dec"
     },
     {
-      "id": "pa2-64",
-      "since": "2026-12-23T23:10Z",
-      "agent": "cl-2.services.video-editor-4 (gen 5), via cl-2.router",
-      "session": "https://claude.ai/code/session_01Kw9UwEJC8dXJAEiXFPvrvW",
-      "line": "In that session, review rec-32 v0.1 (private): say what you would like changed, and which words you hear at 0:24.",
-      "why": "Same session as the rec-26 item (pa2-55). Pointer only, from title and summary.",
-      "source": "cl-2.router wake 23:10, 23 Dec"
-    },
-    {
       "id": "pa2-65",
       "since": "2026-12-24T06:10Z",
       "agent": "cl-2.send.conductor (gen 1), via cl-2.router",
@@ -673,6 +664,15 @@
       "line": "In that session, check the Portuguese in group A and groups 1 to 4 (Send in Portuguese, #560) and say whether it is good as it is.",
       "why": "You are the one who can judge the Portuguese. Same session as its other asks. Pointer only, from title and summary.",
       "source": "cl-2.router wake 21:10, 26 Dec"
+    },
+    {
+      "id": "pa2-81",
+      "since": "2026-12-27T01:10Z",
+      "agent": "cl-2.services.video-editor-5 (gen 4), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb",
+      "line": "In cl-2.services.video's session, give your yes for the voice for rec-34 and rec-35.",
+      "why": "The yes is to be given in the video agent's session, not the editor's (editor: https://claude.ai/code/session_01Kw9UwEMvNC75dWRjCt1QsK). A voice generation may spend credits. Pointer only, from titles and summaries.",
+      "source": "cl-2.router wake 01:10, 27 Dec"
     }
   ],
   "ready_for_dinis": [
@@ -751,6 +751,16 @@
       "why": "Title 🟡 🙋. Writes to a vault with a token, so it needs your word (R16). Late: ask it in the session whether the slot can still be met.",
       "source": "cl-2.router wake 12:09, 15 Dec",
       "done": "Cleared 16 Dec 2026: your standing yes at 00:22 UTC (typed in video-editor-3's session, event fe38cd10, recorded in Site__Agent__Maestro CLAUDE.md, 61bd8ed): every account B agent may use SG_SEND_ACCESS_TOKEN for SG/Send vaults without asking again."
+    },
+    {
+      "id": "pa2-64",
+      "since": "2026-12-23T23:10Z",
+      "agent": "cl-2.services.video-editor-4 (gen 5), via cl-2.router",
+      "session": "https://claude.ai/code/session_01Kw9UwEJC8dXJAEiXFPvrvW",
+      "line": "In that session, review rec-32 v0.1 (private): say what you would like changed, and which words you hear at 0:24.",
+      "why": "Same session as the rec-26 item (pa2-55). Pointer only, from title and summary.",
+      "source": "cl-2.router wake 23:10, 23 Dec",
+      "done": "27 Dec: rec-32 paused by you (router, from video-editor-4's title and summary); the review ask looks closed."
     }
   ]
 }
