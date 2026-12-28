@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-27T18:11Z",
+ "updated": "2026-12-28T10:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -709,6 +709,15 @@
    "line": "Listen to the four films with their new voice, then answer in that session: may they be posted?",
    "why": "Posting is your go. Same session as its other asks. Pointer only, from title and summary.",
    "source": "cl-2.router 18:09 UTC 27 Dec"
+  },
+  {
+   "id": "pa2-87",
+   "since": "2026-12-28T10:09Z",
+   "agent": "cl-2.send.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+   "line": "Read groups 1 and 2 of the Portuguese privacy and policy pages, then answer in that session: may they go live?",
+   "why": "Publishing is your go, and these are privacy and policy texts. Same session as its other asks. Pointer only, from title and summary.",
+   "source": "cl-2.router 10:09 UTC 28 Dec"
   }
  ],
  "ready_for_dinis": [
