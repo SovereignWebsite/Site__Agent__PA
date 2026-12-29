@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-28T14:11Z",
+ "updated": "2026-12-29T08:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -488,10 +488,10 @@
   {
    "id": "pa2-61",
    "since": "2026-12-23T20:10Z",
-   "agent": "cl-2.crm.chatgpt (gen 2), via cl-2.router",
-   "session": "https://claude.ai/code/session_01Kw9UwBUuDezv5Ww9L7uLzf",
+   "agent": "cl-2.crm.chatgpt (gen 3), via cl-2.router",
+   "session": "https://claude.ai/code/session_01Kw9UwBXbwQdfeZ45Grd9J9",
    "line": "Look at this one early. In that session, say whether the feedback snapshot published by mistake (commit 9e0225e) may stay in Site__Agent__CRM-ChatGPT's public history.",
-   "why": "Possible privacy exposure: a feedback snapshot may hold personal data, and it is in a public history now. I have not opened the snapshot, so I do not know what is in it. Removing it means rewriting history, which needs your word. Pointer only, from title and summary.",
+   "why": "Possible privacy exposure: a feedback snapshot may hold personal data, and it is in a public history now. I have not opened the snapshot, so I do not know what is in it. Removing it means rewriting history, which needs your word. Pointer only, from title and summary. 29 Dec: gen 2 is archived, so answer in gen 3's session; its summary recommends leaving the snapshot where it is (from the title and summary only; I have not opened the file, so I cannot judge that).",
    "source": "cl-2.router wake 20:10, 23 Dec"
   },
   {
