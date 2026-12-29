@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-29T08:11Z",
+ "updated": "2026-12-29T17:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -736,6 +736,24 @@
    "line": "Answer in that session: what should a user's list of files say first, who can still open a file, or which folder it is in?",
    "why": "A product design choice only you can make. Same session as its other asks. Pointer only, from title and summary.",
    "source": "cl-2.router 14:09 UTC 28 Dec"
+  },
+  {
+   "agent": "cl-2.send.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+   "since": "2026-12-29T17:09Z",
+   "source": "cl-2.router 17:09 UTC 29 Dec",
+   "id": "pa2-90",
+   "line": "In that session, pick the file viewer drawing: A, B, or the ChatGPT account's third one.",
+   "why": "A design choice only you can make. Same session as its other asks. Pointer only, from title and summary."
+  },
+  {
+   "agent": "cl-2.send.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+   "since": "2026-12-29T17:09Z",
+   "source": "cl-2.router 17:09 UTC 29 Dec",
+   "id": "pa2-91",
+   "line": "Answer in that session: does Google Drive stay ticked in the guide's \"In a picture\" step?",
+   "why": "A product default only you can choose; it may relate to the earlier picture or Google Drive ask (pa2-70). Pointer only, from title and summary."
   }
  ],
  "ready_for_dinis": [
