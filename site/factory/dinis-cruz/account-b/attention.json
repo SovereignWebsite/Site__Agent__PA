@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-30T19:11Z",
+ "updated": "2026-12-30T20:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -16,6 +16,17 @@
    "source": "b.maestro message, 14 Dec",
    "urgent": true,
    "due": "2026-12-15T23:59Z"
+  },
+  {
+   "id": "pa2-100",
+   "since": "2026-12-30T20:09Z",
+   "urgent": true,
+   "urgent_label": "URGENT, do first.",
+   "agent": "cl-2.skills.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+   "line": "Replace the OpenRouter key: revoke the old one at OpenRouter and make a new one. Do not paste either key into any chat.",
+   "why": "The agent reports that the key was printed in its transcript. Until it is revoked, anyone who can read that transcript could use it and spend on the account. Also check its recent usage. From title and summary only; I have not opened the transcript.",
+   "source": "cl-2.router 20:09 UTC 30 Dec"
   },
   {
    "id": "pa2-14",
