@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-30T01:11Z",
+ "updated": "2026-12-30T09:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -763,6 +763,24 @@
    "line": "In that session, read why account A's automatic check refused the container test, then answer: may an agent run it?",
    "why": "A safety check refused this once, so running it elsewhere gets round that refusal unless the reason is understood. Do not say yes without reading the reason. Pointer only, from title and summary.",
    "source": "cl-2.router 01:09 UTC 30 Dec"
+  },
+  {
+   "agent": "cl-2.skills.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+   "since": "2026-12-30T09:09Z",
+   "source": "cl-2.router 09:09 UTC 30 Dec",
+   "id": "pa2-93",
+   "line": "In that session, read the Skills plan (plan.md), then answer: yes, or what should change.",
+   "why": "The agent needs your yes to the plan. Pointer only, from title and summary."
+  },
+  {
+   "agent": "cl-2.skills.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+   "since": "2026-12-30T09:09Z",
+   "source": "cl-2.router 09:09 UTC 30 Dec",
+   "id": "pa2-94",
+   "line": "In that session, say which key signs the skills (cl-1.decisions item 25).",
+   "why": "Which key is trusted to sign is a trust decision, so it needs your word. Pointer only, from title and summary."
   }
  ],
  "ready_for_dinis": [
