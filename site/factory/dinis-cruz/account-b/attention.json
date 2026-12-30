@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-30T21:11Z",
+ "updated": "2026-12-30T22:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -14,7 +14,7 @@
    "agent": "cl-2.skills.conductor",
    "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
    "line": "Replace the OpenRouter key: revoke the old one at OpenRouter and make a new one. Do not paste either key into any chat.",
-   "why": "The agent reports that the key was printed in its transcript. Until it is revoked, anyone who can read that transcript could use it and spend on the account. Also check its recent usage. From title and summary only; I have not opened the transcript. The 21:09 summary no longer mentions this key; that does not show it was replaced, so it stays until you say.",
+   "why": "The agent reports that the key was printed in its transcript. Until it is revoked, anyone who can read that transcript could use it and spend on the account. Also check its recent usage. From title and summary only; I have not opened the transcript. The 21:09 summary no longer mentions this key; that does not show it was replaced, so it stays until you say. The 22:09 summary asks again for the key to be replaced.",
    "source": "cl-2.router 20:09 UTC 30 Dec"
   },
   {
@@ -847,6 +847,15 @@
    "line": "In that session, answer in one word: apply the task 34 rule to corrections in tasks 11 and 33?",
    "why": "I do not know what the task 34 rule says, so read it first. It mentions corrections, so it may relate to the corrections question (pa2-96). Same session as its other asks. Pointer only, from title and summary.",
    "source": "cl-2.router 19:09 UTC 30 Dec"
+  },
+  {
+   "id": "pa2-102",
+   "since": "2026-12-30T22:09Z",
+   "agent": "cl-2.skills.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+   "line": "In that session, say whether it should try the sk-8 test.",
+   "why": "I do not know what the sk-8 test does, so read it first. Deal with the two key and token items (pa2-100, pa2-101) before this. Pointer only, from title and summary.",
+   "source": "cl-2.router 22:09 UTC 30 Dec"
   }
  ],
  "ready_for_dinis": [
