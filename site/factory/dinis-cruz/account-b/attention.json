@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-30T17:11Z",
+ "updated": "2026-12-30T19:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -817,6 +817,15 @@
    "line": "Look in your ChatGPT, then answer in that session: does it ask for your yes before it sends a mail to yourself?",
    "why": "One quick look that only you can do; the agent says it settles its main open point. Check the setting or ask in ChatGPT; there is no need to send a real mail unless you choose to. Pointer only, from title and summary.",
    "source": "cl-2.router 17:09 UTC 30 Dec"
+  },
+  {
+   "id": "pa2-99",
+   "since": "2026-12-30T19:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "In that session, answer in one word: apply the task 34 rule to corrections in tasks 11 and 33?",
+   "why": "I do not know what the task 34 rule says, so read it first. It mentions corrections, so it may relate to the corrections question (pa2-96). Same session as its other asks. Pointer only, from title and summary.",
+   "source": "cl-2.router 19:09 UTC 30 Dec"
   }
  ],
  "ready_for_dinis": [
