@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-30T12:11Z",
+ "updated": "2026-12-30T13:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -790,6 +790,15 @@
    "line": "Check in that session whether it still needs your yes to open the issue list; if it does, answer there.",
    "why": "A cl-1 note at 11:41 is titled \"the RiskMandate list is open\", so this may already be done. Same session as the container test ask (pa2-92). Pointer only, from title and summary.",
    "source": "cl-2.router 12:09 UTC 30 Dec"
+  },
+  {
+   "id": "pa2-96",
+   "since": "2026-12-30T13:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "Answer in that session: who should read the corrections that people send, and for how long should we keep them?",
+   "why": "Both decide how people's data is handled, so they need your word. Name a person only with their consent. Same session as pa2-92 and pa2-95. Pointer only, from title and summary.",
+   "source": "cl-2.router 13:09 UTC 30 Dec"
   }
  ],
  "ready_for_dinis": [
