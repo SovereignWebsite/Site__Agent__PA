@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-30T20:11Z",
+ "updated": "2026-12-30T21:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -14,8 +14,19 @@
    "agent": "cl-2.skills.conductor",
    "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
    "line": "Replace the OpenRouter key: revoke the old one at OpenRouter and make a new one. Do not paste either key into any chat.",
-   "why": "The agent reports that the key was printed in its transcript. Until it is revoked, anyone who can read that transcript could use it and spend on the account. Also check its recent usage. From title and summary only; I have not opened the transcript.",
+   "why": "The agent reports that the key was printed in its transcript. Until it is revoked, anyone who can read that transcript could use it and spend on the account. Also check its recent usage. From title and summary only; I have not opened the transcript. The 21:09 summary no longer mentions this key; that does not show it was replaced, so it stays until you say.",
    "source": "cl-2.router 20:09 UTC 30 Dec"
+  },
+  {
+   "id": "pa2-101",
+   "since": "2026-12-30T21:09Z",
+   "urgent": true,
+   "urgent_label": "URGENT, do with the key item above.",
+   "agent": "cl-2.skills.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+   "line": "In that session, decide whether the SGit Send token needs replacing: was what appeared the real token or only a test name? Do not paste it into any chat.",
+   "why": "If it was the real token, anyone who can read the transcript could use it. Your standing yes of 16 Dec lets agents use this token; it does not cover it being shown. From title and summary only; I have not opened the transcript.",
+   "source": "cl-2.router 21:09 UTC 30 Dec"
   },
   {
    "id": "pa2-14",
