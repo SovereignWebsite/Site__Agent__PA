@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-29T17:11Z",
+ "updated": "2026-12-30T01:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -754,6 +754,15 @@
    "id": "pa2-91",
    "line": "Answer in that session: does Google Drive stay ticked in the guide's \"In a picture\" step?",
    "why": "A product default only you can choose; it may relate to the earlier picture or Google Drive ask (pa2-70). Pointer only, from title and summary."
+  },
+  {
+   "id": "pa2-92",
+   "since": "2026-12-30T01:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "In that session, read why account A's automatic check refused the container test, then answer: may an agent run it?",
+   "why": "A safety check refused this once, so running it elsewhere gets round that refusal unless the reason is understood. Do not say yes without reading the reason. Pointer only, from title and summary.",
+   "source": "cl-2.router 01:09 UTC 30 Dec"
   }
  ],
  "ready_for_dinis": [
