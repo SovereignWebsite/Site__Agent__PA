@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-30T22:11Z",
+ "updated": "2026-12-31T09:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -856,6 +856,24 @@
    "line": "In that session, say whether it should try the sk-8 test.",
    "why": "I do not know what the sk-8 test does, so read it first. Deal with the two key and token items (pa2-100, pa2-101) before this. Pointer only, from title and summary.",
    "source": "cl-2.router 22:09 UTC 30 Dec"
+  },
+  {
+   "id": "pa2-103",
+   "since": "2026-12-31T09:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "Answer in that session: should the store's team take down the \"Pay £10\" button for the retired pack?",
+   "why": "A live pay button for a retired pack may let someone pay for something no longer offered, so it is worth answering soon. Pointer only, from title and summary.",
+   "source": "cl-2.router 09:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-104",
+   "since": "2026-12-31T09:09Z",
+   "agent": "cl-2.skills.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+   "line": "Answer in that session: should the newcomers' page wait for a skill that needs no key and no install?",
+   "why": "A choice about when to publish. Same session as the key and token items (pa2-100, pa2-101). Pointer only, from title and summary.",
+   "source": "cl-2.router 09:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
