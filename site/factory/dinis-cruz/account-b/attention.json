@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T22:11Z",
+ "updated": "2026-12-31T23:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1175,6 +1175,42 @@
    "line": "In that session, answer: does the \"give somebody a key\" page wait for OpenRouter or ship, and the Google Cloud pictures question (#1157)?",
    "why": "Product choices only you can make. Same session as pa2-126. Pointer only, from title and summary.",
    "source": "cl-2.router 22:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-138",
+   "since": "2026-12-31T23:09Z",
+   "agent": "cl-2.send.persona",
+   "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
+   "line": "In that session, answer: shall \"I stopped using this key\" be built now, with the key page later (#660)?",
+   "why": "A choice of what gets built first. Pointer only, from title and summary.",
+   "source": "cl-2.router 23:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-139",
+   "since": "2026-12-31T23:09Z",
+   "agent": "cl-2.send.dev",
+   "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
+   "line": "In that session, answer: may it attach the Send website repository with push rights and run one dry-run push, which sends nothing?",
+   "why": "New push access is your word, even though the test push sends nothing. Pointer only, from title and summary.",
+   "source": "cl-2.router 23:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-140",
+   "since": "2026-12-31T23:09Z",
+   "agent": "cl-2.send.crm",
+   "session": "https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5",
+   "line": "In that session, answer: may it use the access token of the Send test server to make and fill one private vault with made-up people? Do not paste the token into any chat.",
+   "why": "Using a token needs your word. The data is described as made-up. Pointer only, from title and summary.",
+   "source": "cl-2.router 23:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-141",
+   "since": "2026-12-31T23:09Z",
+   "agent": "cl-2.send.tools",
+   "session": "https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy",
+   "line": "In that session, answer (#531): may the Wi-Fi sign picture open without an end, if security agrees?",
+   "why": "A picture that never expires is your choice, and it depends on security agreeing. Same session as pa2-136. Pointer only, from title and summary.",
+   "source": "cl-2.router 23:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
