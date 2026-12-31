@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T16:11Z",
+ "updated": "2026-12-31T18:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -38,6 +38,17 @@
    "source": "cl-2.router 15:09 UTC 31 Dec",
    "urgent": true,
    "urgent_label": "Asked for today, 31 Dec."
+  },
+  {
+   "id": "pa2-123",
+   "since": "2026-12-31T18:09Z",
+   "agent": "cl-2.send.pm (the yes goes to cl-2.infra)",
+   "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
+   "line": "Read why in cl-2.send.pm's session, then give or refuse the signer override yes in cl-2.infra's session.",
+   "why": "The agent says the live site is blocked on this. A signer override bypasses a signing check, so read the reason before saying yes. I do not have the infra link here. Pointer only, from title and summary.",
+   "source": "cl-2.router 18:09 UTC 31 Dec",
+   "urgent": true,
+   "urgent_label": "Live site reported blocked."
   },
   {
    "id": "pa2-14",
@@ -993,6 +1004,51 @@
    "line": "In that session, answer: should commit lines name plain \"Claude\" or the model?",
    "why": "Account B's rule is that no model name goes into pushed files other than the attribution line, so say which you want. Pointer only, from title and summary.",
    "source": "cl-2.router 16:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-118",
+   "since": "2026-12-31T18:09Z",
+   "agent": "cl-2.observatory",
+   "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+   "line": "In that session, answer: may it push its stop-on-a-short-list patch to dev of Site__Agent__Maestro?",
+   "why": "A push outside its own home needs your yes. It may be the same patch as pa2-109. Pointer only, from title and summary.",
+   "source": "cl-2.router 18:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-119",
+   "since": "2026-12-31T18:09Z",
+   "agent": "cl-2.send.feedback",
+   "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+   "line": "In that session, answer: may the keys of two vaults go to it, sealed for its key? Do not paste a vault key into any chat.",
+   "why": "Who holds a vault key is your choice. Pointer only, from title and summary.",
+   "source": "cl-2.router 18:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-120",
+   "since": "2026-12-31T18:09Z",
+   "agent": "cl-2.send.openrouter",
+   "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+   "line": "In that session, choose what to build first for Hugging Face: the voice in the browser, or the page without a limit.",
+   "why": "A product choice only you can make. Pointer only, from title and summary.",
+   "source": "cl-2.router 18:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-121",
+   "since": "2026-12-31T18:09Z",
+   "agent": "cl-2.send.ambassador",
+   "session": "https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK",
+   "line": "In that session, look at the two picture rounds and answer.",
+   "why": "The summary says both need you, not what it asks. Pointer only, from title and summary.",
+   "source": "cl-2.router 18:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-122",
+   "since": "2026-12-31T18:09Z",
+   "agent": "cl-2.rm.evidence",
+   "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+   "line": "In that session, answer: may it be the reader of your private lane, and make the lane once the licence amendment is signed?",
+   "why": "Reading your private lane is access only you can give. It may answer the reader question in pa2-116. Pointer only, from title and summary.",
+   "source": "cl-2.router 18:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
