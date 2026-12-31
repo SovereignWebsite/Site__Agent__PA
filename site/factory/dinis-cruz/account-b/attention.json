@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T19:11Z",
+ "updated": "2026-12-31T20:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1076,6 +1076,69 @@
    "line": "In that session, say which voice is good enough to go on with: Phonon or Kokoro?",
    "why": "This is newer than its Hugging Face question (pa2-120); answer this one first. Pointer only, from title and summary.",
    "source": "cl-2.router 19:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-127",
+   "since": "2026-12-31T20:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "In that session, answer: does a person really answer within 24 hours, as the pricing and offer pages promise, or shall it prepare removing the promise?",
+   "why": "Only you know whether it is true. A published promise that is not kept is a claim to customers, so answer soon. Pointer only, from title and summary.",
+   "source": "cl-2.router 20:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-128",
+   "since": "2026-12-31T20:09Z",
+   "agent": "cl-2.send.skill",
+   "session": "https://claude.ai/code/session_01Kw9UwDPSd11WwyWoxaXDRr",
+   "line": "In that session, answer: may it make the first push of Send as Picture 0.1.0 to dev, which also publishes its web page?",
+   "why": "The push publishes a page, so it is your go. Pointer only, from title and summary.",
+   "source": "cl-2.router 20:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-129",
+   "since": "2026-12-31T20:09Z",
+   "agent": "cl-2.send.design",
+   "session": "https://claude.ai/code/session_01Kw9UwBPmf72YxShtcWrhfA",
+   "line": "In that session, answer: shall \"Make one back\" be built as drawn (#1103)?",
+   "why": "A design choice only you can make. Pointer only, from title and summary.",
+   "source": "cl-2.router 20:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-130",
+   "since": "2026-12-31T20:09Z",
+   "agent": "cl-2.send.drive",
+   "session": "https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH",
+   "line": "In that session, give your word on the change that stops offering Google Drive to new personas.",
+   "why": "A product default. Same session as pa2-125. Pointer only, from title and summary.",
+   "source": "cl-2.router 20:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-131",
+   "since": "2026-12-31T20:09Z",
+   "agent": "cl-2.send.persona",
+   "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
+   "line": "In that session, answer the first visit (0017) and the question on #1064.",
+   "why": "The summary does not say what the question is, so read it there. Pointer only, from title and summary.",
+   "source": "cl-2.router 20:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-132",
+   "since": "2026-12-31T20:09Z",
+   "agent": "cl-2.send.pm",
+   "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
+   "line": "In that session, give or refuse your word on its key in the roles file of Issues__Send (PR 1173).",
+   "why": "A key in a roles file grants trust, so it needs your word. Same session as the signer override (pa2-123). Pointer only, from title and summary.",
+   "source": "cl-2.router 20:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-133",
+   "since": "2026-12-31T20:09Z",
+   "agent": "cl-2.send.ambassador",
+   "session": "https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK",
+   "line": "Send round-1b.png between two of your mailboxes, then give that session the answer it asks for.",
+   "why": "Only you can use your mailboxes. This is newer than its picture rounds ask (pa2-121). Pointer only, from title and summary.",
+   "source": "cl-2.router 20:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
