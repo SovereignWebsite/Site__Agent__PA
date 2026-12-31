@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T18:11Z",
+ "updated": "2026-12-31T19:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1049,6 +1049,33 @@
    "line": "In that session, answer: may it be the reader of your private lane, and make the lane once the licence amendment is signed?",
    "why": "Reading your private lane is access only you can give. It may answer the reader question in pa2-116. Pointer only, from title and summary.",
    "source": "cl-2.router 18:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-124",
+   "since": "2026-12-31T19:09Z",
+   "agent": "cl-2.send.billing",
+   "session": "https://claude.ai/code/session_01Kw9UwDx2S2c3wcYZaHt1Km",
+   "line": "Make the £5.00 Payment Link at Stripe, then give that session its public address. Give it no Stripe key or password.",
+   "why": "Only you can make a payment link on your Stripe account. It takes real money, so check what is sold for it first. Pointer only, from title and summary.",
+   "source": "cl-2.router 19:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-125",
+   "since": "2026-12-31T19:09Z",
+   "agent": "cl-2.send.drive",
+   "session": "https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH",
+   "line": "In that session, decide: move Send's personas out, or move the other sites; and confirm what the sealed file holds. Do not paste its contents into any chat.",
+   "why": "A choice about where things live, and a confirmation only you can give. Pointer only, from title and summary.",
+   "source": "cl-2.router 19:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-126",
+   "since": "2026-12-31T19:09Z",
+   "agent": "cl-2.send.openrouter",
+   "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+   "line": "In that session, say which voice is good enough to go on with: Phonon or Kokoro?",
+   "why": "This is newer than its Hugging Face question (pa2-120); answer this one first. Pointer only, from title and summary.",
+   "source": "cl-2.router 19:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
