@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T21:11Z",
+ "updated": "2026-12-31T22:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -921,7 +921,7 @@
    "agent": "cl-2.rm.vault",
    "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
    "line": "In that session, answer: may it make the public vault, first with only the README, with itself as the only writer?",
-   "why": "Making something public is your yes. Pointer only, from title and summary. Updated 16:09: the yes now also covers using your vault server access for that one vault.",
+   "why": "Making something public is your yes. Pointer only, from title and summary. Updated 16:09: the yes now also covers using your vault server access for that one vault. Updated 22:09: the yes now also covers publishing the front page with two named entries in it. Read it first; a named private person needs their consent.",
    "source": "cl-2.router 14:09 UTC 31 Dec"
   },
   {
@@ -1139,6 +1139,42 @@
    "line": "Send round-1b.png between two of your mailboxes, then give that session the answer it asks for.",
    "why": "Only you can use your mailboxes. This is newer than its picture rounds ask (pa2-121). Pointer only, from title and summary.",
    "source": "cl-2.router 20:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-134",
+   "since": "2026-12-31T22:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "In that session, answer: shall releases 1.41.37 and 1.41.38 go live on riskmandate.ai on 1 January, after midnight UTC?",
+   "why": "A release is your go. Separate from the four releases asked for on 31 Dec (pa2-111). Pointer only, from title and summary.",
+   "source": "cl-2.router 22:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-135",
+   "since": "2026-12-31T22:09Z",
+   "agent": "cl-2.send.ambassador",
+   "session": "https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK",
+   "line": "In that session, answer: may one item get a new voice recording, for at most 350 credits?",
+   "why": "A spend is your yes. The limit quoted is 350 credits. Pointer only, from title and summary.",
+   "source": "cl-2.router 22:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-136",
+   "since": "2026-12-31T22:09Z",
+   "agent": "cl-2.send.tools",
+   "session": "https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy",
+   "line": "In that session, choose among the password drawings (#531).",
+   "why": "A design choice only you can make. Pointer only, from title and summary.",
+   "source": "cl-2.router 22:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-137",
+   "since": "2026-12-31T22:09Z",
+   "agent": "cl-2.send.openrouter",
+   "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+   "line": "In that session, answer: does the \"give somebody a key\" page wait for OpenRouter or ship, and the Google Cloud pictures question (#1157)?",
+   "why": "Product choices only you can make. Same session as pa2-126. Pointer only, from title and summary.",
+   "source": "cl-2.router 22:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
