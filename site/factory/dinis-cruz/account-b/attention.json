@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T09:11Z",
+ "updated": "2026-12-31T14:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -874,6 +874,60 @@
    "line": "Answer in that session: should the newcomers' page wait for a skill that needs no key and no install?",
    "why": "A choice about when to publish. Same session as the key and token items (pa2-100, pa2-101). Pointer only, from title and summary.",
    "source": "cl-2.router 09:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-105",
+   "since": "2026-12-31T14:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "In that session, answer: yes to the three releases, so the security reading can start?",
+   "why": "The security reading waits on your yes. Part of moving account A's work. Pointer only, from title and summary.",
+   "source": "cl-2.router 14:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-106",
+   "since": "2026-12-31T14:09Z",
+   "agent": "cl-2.rm.site",
+   "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+   "line": "In that session: approve release 1.41.36 (or not), check three \"we/our\" edits, and say whether it gets push to Issues__RiskMandate.",
+   "why": "A release and a new write access both need your word. Access is arranged by infra. Pointer only, from title and summary.",
+   "source": "cl-2.router 14:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-107",
+   "since": "2026-12-31T14:09Z",
+   "agent": "cl-2.rm.vault",
+   "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
+   "line": "In that session, answer: may it make the public vault, first with only the README, with itself as the only writer?",
+   "why": "Making something public is your yes. Pointer only, from title and summary.",
+   "source": "cl-2.router 14:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-108",
+   "since": "2026-12-31T14:09Z",
+   "agent": "cl-2.skills.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+   "line": "In that session, answer: may the new sgit page and the instructions for agents go online?",
+   "why": "Publishing is your go. Deal with the key and token items (pa2-100, pa2-101) first. Pointer only, from title and summary.",
+   "source": "cl-2.router 14:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-109",
+   "since": "2026-12-31T14:09Z",
+   "agent": "cl-2.observatory",
+   "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+   "line": "In that session, give your word to issue its licence, and to apply the patch once semgrep passes.",
+   "why": "A licence and a patch need your word; the patch is conditional on the semgrep check passing. Pointer only, from title and summary.",
+   "source": "cl-2.router 14:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-110",
+   "since": "2026-12-31T14:09Z",
+   "agent": "cl-2.crm.workflow",
+   "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
+   "line": "In that session, answer: shall we build the vault key fix?",
+   "why": "A decision on how vault keys are handled. Pointer only, from title and summary.",
+   "source": "cl-2.router 14:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
