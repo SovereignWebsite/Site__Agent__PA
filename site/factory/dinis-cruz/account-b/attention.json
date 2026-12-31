@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T14:11Z",
+ "updated": "2026-12-31T15:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -27,6 +27,17 @@
    "line": "In that session, decide whether the SGit Send token needs replacing: was what appeared the real token or only a test name? Do not paste it into any chat.",
    "why": "If it was the real token, anyone who can read the transcript could use it. Your standing yes of 16 Dec lets agents use this token; it does not cover it being shown. From title and summary only; I have not opened the transcript.",
    "source": "cl-2.router 21:09 UTC 30 Dec"
+  },
+  {
+   "id": "pa2-111",
+   "since": "2026-12-31T15:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "In that session, answer: shall releases 1.41.33 and 1.41.34 go live on riskmandate.ai today?",
+   "why": "It asks for today, 31 Dec. A release is your go; check the security reading there first. Pointer only, from title and summary.",
+   "source": "cl-2.router 15:09 UTC 31 Dec",
+   "urgent": true,
+   "urgent_label": "Asked for today, 31 Dec."
   },
   {
    "id": "pa2-14",
@@ -928,6 +939,33 @@
    "line": "In that session, answer: shall we build the vault key fix?",
    "why": "A decision on how vault keys are handled. Pointer only, from title and summary.",
    "source": "cl-2.router 14:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-112",
+   "since": "2026-12-31T15:09Z",
+   "agent": "cl-2.rm.site",
+   "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+   "line": "In that session, answer: shall release 1.41.35 go without the \"One job\" picture?",
+   "why": "A release choice. It may relate to the 1.41.36 approval (pa2-106). Pointer only, from title and summary.",
+   "source": "cl-2.router 15:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-113",
+   "since": "2026-12-31T15:09Z",
+   "agent": "cl-2.rm.picture",
+   "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
+   "line": "Wait until security has read both pictures, then answer in that session: yes or no.",
+   "why": "Not ready for you yet: it waits on the security reading. Pointer only, from title and summary.",
+   "source": "cl-2.router 15:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-114",
+   "since": "2026-12-31T15:09Z",
+   "agent": "cl-2.observability",
+   "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+   "line": "In that session, answer: may it use this account's SG/Send access to drain the counting lanes of send.sgit.ai, newsroom.sgit.ai and riskmandate.ai every four hours, and push to their data and report vaults?",
+   "why": "Your standing yes of 16 Dec covers making and pushing vaults; draining lanes reads as more than that. It is also a repeating schedule, so it needs your own word. Pointer only, from title and summary.",
+   "source": "cl-2.router 15:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
