@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T15:11Z",
+ "updated": "2026-12-31T16:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -33,8 +33,8 @@
    "since": "2026-12-31T15:09Z",
    "agent": "cl-2.rm.conductor",
    "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
-   "line": "In that session, answer: shall releases 1.41.33 and 1.41.34 go live on riskmandate.ai today?",
-   "why": "It asks for today, 31 Dec. A release is your go; check the security reading there first. Pointer only, from title and summary.",
+   "line": "In that session, answer: shall releases 1.41.33 to 1.41.36 (four of them) go live on riskmandate.ai today?",
+   "why": "It asks for today, 31 Dec. A release is your go; check the security reading there first. Pointer only, from title and summary. Updated 16:09: now four releases, so it overlaps the 1.41.36 approval asked by rm.site (pa2-106).",
    "source": "cl-2.router 15:09 UTC 31 Dec",
    "urgent": true,
    "urgent_label": "Asked for today, 31 Dec."
@@ -910,7 +910,7 @@
    "agent": "cl-2.rm.vault",
    "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
    "line": "In that session, answer: may it make the public vault, first with only the README, with itself as the only writer?",
-   "why": "Making something public is your yes. Pointer only, from title and summary.",
+   "why": "Making something public is your yes. Pointer only, from title and summary. Updated 16:09: the yes now also covers using your vault server access for that one vault.",
    "source": "cl-2.router 14:09 UTC 31 Dec"
   },
   {
@@ -966,6 +966,33 @@
    "line": "In that session, answer: may it use this account's SG/Send access to drain the counting lanes of send.sgit.ai, newsroom.sgit.ai and riskmandate.ai every four hours, and push to their data and report vaults?",
    "why": "Your standing yes of 16 Dec covers making and pushing vaults; draining lanes reads as more than that. It is also a repeating schedule, so it needs your own word. Pointer only, from title and summary.",
    "source": "cl-2.router 15:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-115",
+   "since": "2026-12-31T16:09Z",
+   "agent": "cl-2.rm.site",
+   "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+   "line": "In that session, answer: may it release the closed hand-back page to riskmandate-try once its licence is issued?",
+   "why": "A release is your go, and it is conditional on the licence. Pointer only, from title and summary.",
+   "source": "cl-2.router 16:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-116",
+   "since": "2026-12-31T16:09Z",
+   "agent": "cl-2.rm.evidence",
+   "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+   "line": "In that session, name the reader for the open.mjs check and say yes (or not).",
+   "why": "The check waits on your choice of reader. Name a person only with their consent. Pointer only, from title and summary.",
+   "source": "cl-2.router 16:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-117",
+   "since": "2026-12-31T16:09Z",
+   "agent": "cl-2.rm.picture",
+   "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
+   "line": "In that session, answer: should commit lines name plain \"Claude\" or the model?",
+   "why": "Account B's rule is that no model name goes into pushed files other than the attribution line, so say which you want. Pointer only, from title and summary.",
+   "source": "cl-2.router 16:09 UTC 31 Dec"
   }
  ],
  "ready_for_dinis": [
