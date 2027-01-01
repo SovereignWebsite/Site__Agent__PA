@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-01T00:11Z",
+ "updated": "2027-01-01T02:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1218,6 +1218,24 @@
    "line": "In that session, answer: may it put both OpenRouter releases live, and have the site accept its key from then on?",
    "why": "A release and a standing trust in a key both need your word. Check which key it means: an OpenRouter key was reported printed in another agent's transcript (pa2-100), and a printed key should not be accepted. Pointer only, from title and summary.",
    "source": "cl-2.router 00:09 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-143",
+   "since": "2027-01-01T02:09Z",
+   "agent": "cl-2.send.dev",
+   "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
+   "line": "In that session, answer: shall it release v0.2.81, which changes the deploy workflow in .github?",
+   "why": "A release is your go, and a change to the deploy workflow changes what can publish the site, so check the security read first. Pointer only, from title and summary.",
+   "source": "cl-2.router 02:09 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-144",
+   "since": "2027-01-01T02:09Z",
+   "agent": "cl-2.observability",
+   "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+   "line": "In that session, answer its two open questions about a restore go-ahead.",
+   "why": "A restore can overwrite data, so read what is restored, and over what, before saying yes. Pointer only, from title and summary.",
+   "source": "cl-2.router 02:09 UTC 1 Jan"
   }
  ],
  "ready_for_dinis": [
