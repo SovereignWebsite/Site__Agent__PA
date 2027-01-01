@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2026-12-31T23:11Z",
+ "updated": "2027-01-01T00:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -27,17 +27,6 @@
    "line": "In that session, decide whether the SGit Send token needs replacing: was what appeared the real token or only a test name? Do not paste it into any chat.",
    "why": "If it was the real token, anyone who can read the transcript could use it. Your standing yes of 16 Dec lets agents use this token; it does not cover it being shown. From title and summary only; I have not opened the transcript.",
    "source": "cl-2.router 21:09 UTC 30 Dec"
-  },
-  {
-   "id": "pa2-111",
-   "since": "2026-12-31T15:09Z",
-   "agent": "cl-2.rm.conductor",
-   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
-   "line": "In that session, answer: shall releases 1.41.33 to 1.41.36 (four of them) go live on riskmandate.ai today?",
-   "why": "It asks for today, 31 Dec. A release is your go; check the security reading there first. Pointer only, from title and summary. Updated 16:09: now four releases, so it overlaps the 1.41.36 approval asked by rm.site (pa2-106).",
-   "source": "cl-2.router 15:09 UTC 31 Dec",
-   "urgent": true,
-   "urgent_label": "Asked for today, 31 Dec."
   },
   {
    "id": "pa2-123",
@@ -952,6 +941,15 @@
    "source": "cl-2.router 14:09 UTC 31 Dec"
   },
   {
+   "id": "pa2-111",
+   "since": "2026-12-31T15:09Z",
+   "agent": "cl-2.rm.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+   "line": "In that session, answer: shall releases 1.41.33 to 1.41.36 (four of them) go live on riskmandate.ai today?",
+   "why": "It asks for today, 31 Dec. A release is your go; check the security reading there first. Pointer only, from title and summary. Updated 16:09: now four releases, so it overlaps the 1.41.36 approval asked by rm.site (pa2-106). Note, 1 Jan: the day it asked for (31 Dec) has passed; I have not seen an answer. Check in the session whether it still stands.",
+   "source": "cl-2.router 15:09 UTC 31 Dec"
+  },
+  {
    "id": "pa2-112",
    "since": "2026-12-31T15:09Z",
    "agent": "cl-2.rm.site",
@@ -1145,8 +1143,8 @@
    "since": "2026-12-31T22:09Z",
    "agent": "cl-2.rm.conductor",
    "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
-   "line": "In that session, answer: shall releases 1.41.37 and 1.41.38 go live on riskmandate.ai on 1 January, after midnight UTC?",
-   "why": "A release is your go. Separate from the four releases asked for on 31 Dec (pa2-111). Pointer only, from title and summary.",
+   "line": "In that session, answer: shall releases 1.41.37 to 1.41.41 (five of them) go live on riskmandate.ai on 1 January? 1.41.39 has a slightly darker green.",
+   "why": "A release is your go. Separate from the four releases asked for on 31 Dec (pa2-111). Pointer only, from title and summary. Updated 00:09 1 Jan: now five releases.",
    "source": "cl-2.router 22:09 UTC 31 Dec"
   },
   {
@@ -1211,6 +1209,15 @@
    "line": "In that session, answer (#531): may the Wi-Fi sign picture open without an end, if security agrees?",
    "why": "A picture that never expires is your choice, and it depends on security agreeing. Same session as pa2-136. Pointer only, from title and summary.",
    "source": "cl-2.router 23:09 UTC 31 Dec"
+  },
+  {
+   "id": "pa2-142",
+   "since": "2027-01-01T00:09Z",
+   "agent": "cl-2.send.openrouter",
+   "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+   "line": "In that session, answer: may it put both OpenRouter releases live, and have the site accept its key from then on?",
+   "why": "A release and a standing trust in a key both need your word. Check which key it means: an OpenRouter key was reported printed in another agent's transcript (pa2-100), and a printed key should not be accepted. Pointer only, from title and summary.",
+   "source": "cl-2.router 00:09 UTC 1 Jan"
   }
  ],
  "ready_for_dinis": [
