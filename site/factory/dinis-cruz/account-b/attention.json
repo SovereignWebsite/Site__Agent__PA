@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-01T11:11Z",
+ "updated": "2027-01-01T12:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1260,8 +1260,8 @@
    "since": "2027-01-01T11:09Z",
    "agent": "cl-2.send.tools",
    "session": "https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy",
-   "line": "In that session, answer its one yes for Video Recorder v0.2.3 (or say no).",
-   "why": "Its title shows red, so it reads as blocked. Read what the yes releases before giving it. Pointer only, from title and summary.",
+   "line": "In that session, answer: may it publish Video Recorder v0.2.3, commit 9482d379, to its live site?",
+   "why": "Its title shows red, so it reads as blocked. Read what the yes releases before giving it. Pointer only, from title and summary. Updated 12:09: the yes is a publish to its live site.",
    "source": "cl-2.router 11:09 UTC 1 Jan"
   },
   {
@@ -1281,6 +1281,33 @@
    "line": "In that session, answer: should the \"Your key goes with it\" box be off at first when a secret is for nobody in particular?",
    "why": "A privacy default only you can choose. Pointer only, from title and summary.",
    "source": "cl-2.router 11:09 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-150",
+   "since": "2027-01-01T12:09Z",
+   "agent": "cl-2.send.feedback",
+   "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+   "line": "In that session, give it a persona's public key, and say yes or no to the access token. Paste a public key only, never a token or private key.",
+   "why": "A token needs your word. Same session as the vault keys ask (pa2-119). Pointer only, from title and summary.",
+   "source": "cl-2.router 12:09 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-151",
+   "since": "2027-01-01T12:09Z",
+   "agent": "cl-2.send.openrouter",
+   "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+   "line": "Listen to the two greetings, then answer in that session: are they good enough to make this a tool of its own?",
+   "why": "Only you can judge this. Pointer only, from title and summary.",
+   "source": "cl-2.router 12:09 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-152",
+   "since": "2027-01-01T12:09Z",
+   "agent": "cl-2.send.pm",
+   "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
+   "line": "In that session, answer: is Send one shared team for all accounts, led by cl-2.send.conductor?",
+   "why": "A decision about who leads across accounts is yours. Pointer only, from title and summary.",
+   "source": "cl-2.router 12:09 UTC 1 Jan"
   }
  ],
  "ready_for_dinis": [
