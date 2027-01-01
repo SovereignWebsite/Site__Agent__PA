@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-01T19:12Z",
+ "updated": "2027-01-01T23:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1353,6 +1353,33 @@
    "line": "In that session, answer: should the two-tab browser check be a condition in both security readers' licences?",
    "why": "A licence condition is yours to set. It is the one question cl-2.maestro says is open with you on these releases. Passed on by cl-2.router.",
    "source": "cl-2.router 19:11 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-161",
+   "since": "2027-01-01T23:09Z",
+   "agent": "cl-2.send.feedback",
+   "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+   "line": "In that session, answer: may it spend up to 3 US dollars on the missing examples, and on which OpenRouter account? Do not paste a key.",
+   "why": "A spend is your yes. If the account is the one whose key was reported printed, replace that key first (pa2-100). Pointer only, from title and summary.",
+   "source": "cl-2.router 23:10 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-162",
+   "since": "2027-01-01T23:09Z",
+   "agent": "cl-2.send.feedback",
+   "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+   "line": "In that session, give your word on the licence of the bake-off vault before its pictures are used again.",
+   "why": "A licence for reusing pictures is yours to decide. From a cl-1 note, as the router passed it.",
+   "source": "cl-2.router 23:10 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-163",
+   "since": "2027-01-01T23:09Z",
+   "agent": "cl-2.send.llm",
+   "session": "https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok",
+   "line": "In that session, answer the licence question on #1384.",
+   "why": "Its title says #1384 waits for your answer; it may be the same licence question as pa2-162, so check. Pointer only, from the title.",
+   "source": "cl-2.router 23:10 UTC 1 Jan"
   }
  ],
  "ready_for_dinis": [
