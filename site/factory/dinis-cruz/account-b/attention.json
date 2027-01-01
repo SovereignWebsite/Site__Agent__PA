@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-01T05:11Z",
+ "updated": "2027-01-01T11:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1254,6 +1254,33 @@
    "line": "In that session, answer: may it push security-approved changes to dev of the observability template repository?",
    "why": "A standing push right needs your word. Not urgent. Pointer only, from title and summary.",
    "source": "cl-2.router 05:09 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-147",
+   "since": "2027-01-01T11:09Z",
+   "agent": "cl-2.send.tools",
+   "session": "https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy",
+   "line": "In that session, answer its one yes for Video Recorder v0.2.3 (or say no).",
+   "why": "Its title shows red, so it reads as blocked. Read what the yes releases before giving it. Pointer only, from title and summary.",
+   "source": "cl-2.router 11:09 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-148",
+   "since": "2027-01-01T11:09Z",
+   "agent": "cl-2.send.pm (and billing)",
+   "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
+   "line": "Read the five privacy sentences on Issues__Send issue 179, then answer in that session: do you agree with them?",
+   "why": "These are privacy statements made to users, so read each one and check it is true. Pointer only, from title and summary.",
+   "source": "cl-2.router 11:09 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-149",
+   "since": "2027-01-01T11:09Z",
+   "agent": "cl-2.send.persona",
+   "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
+   "line": "In that session, answer: should the \"Your key goes with it\" box be off at first when a secret is for nobody in particular?",
+   "why": "A privacy default only you can choose. Pointer only, from title and summary.",
+   "source": "cl-2.router 11:09 UTC 1 Jan"
   }
  ],
  "ready_for_dinis": [
