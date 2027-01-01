@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-01T14:11Z",
+ "updated": "2027-01-01T15:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1317,6 +1317,24 @@
    "line": "Read the Portuguese Messages sentences in the comment on Issues__Send issue #581, then answer in that session: are they good, or what should change?",
    "why": "You are the one who can judge the Portuguese. It is on the same issue as the earlier sentences to read (pa2-80). Pointer only, from title and summary.",
    "source": "cl-2.router 14:10 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-154",
+   "since": "2027-01-01T15:09Z",
+   "agent": "cl-2.send.billing",
+   "session": "https://claude.ai/code/session_01Kw9UwDx2S2c3wcYZaHt1Km",
+   "line": "In that session, answer: is the Portuguese on Issues__Send issue #581 good as it stands?",
+   "why": "Read it in the same sitting as the other Portuguese on #581 (pa2-80, pa2-153). Pointer only, from title and summary.",
+   "source": "cl-2.router 15:10 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-155",
+   "since": "2027-01-01T15:09Z",
+   "agent": "cl-2.send.design",
+   "session": "https://claude.ai/code/session_01Kw9UwBPmf72YxShtcWrhfA",
+   "line": "In that session, answer its one question about the drawings (1328 and #1331).",
+   "why": "The title says it has one question for you; I do not know what it asks. Pointer only, from title and summary.",
+   "source": "cl-2.router 15:10 UTC 1 Jan"
   }
  ],
  "ready_for_dinis": [
