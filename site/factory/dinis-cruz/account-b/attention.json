@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-01T15:11Z",
+ "updated": "2027-01-01T16:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1335,6 +1335,15 @@
    "line": "In that session, answer its one question about the drawings (1328 and #1331).",
    "why": "The title says it has one question for you; I do not know what it asks. Pointer only, from title and summary.",
    "source": "cl-2.router 15:10 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-156",
+   "since": "2027-01-01T16:09Z",
+   "agent": "cl-2.send.dev",
+   "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
+   "line": "In that session, answer: yes to v0.2.85 (89845a51)? And should cl-1.security.semgrep be woken as a second-account reader?",
+   "why": "A release is your go, and waking an agent on another account is a cross-account step. It may replace the v0.2.81 ask (pa2-143); check in the session. Pointer only, from the summary.",
+   "source": "cl-2.router 16:10 UTC 1 Jan"
   }
  ],
  "ready_for_dinis": [
