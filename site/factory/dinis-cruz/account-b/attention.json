@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-02T01:11Z",
+ "updated": "2027-01-02T03:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1398,6 +1398,15 @@
    "line": "In that session, read its list, then answer: do you say yes to it?",
    "why": "I do not know what is on the list, so read it before saying yes. A Google agent's list may involve access to Google accounts (R16). Pointer only, from the summary.",
    "source": "cl-2.router 01:10 UTC 2 Jan"
+  },
+  {
+   "id": "pa2-166",
+   "since": "2027-01-02T03:09Z",
+   "agent": "cl-2.send.dev",
+   "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
+   "line": "In that session, give (or refuse) your yes by name for \"Only I can open the answer\".",
+   "why": "The agent asks for your yes by name. I do not know what releasing it involves, so read it there. Pointer only, from the summary.",
+   "source": "cl-2.router 03:10 UTC 2 Jan"
   }
  ],
  "ready_for_dinis": [
