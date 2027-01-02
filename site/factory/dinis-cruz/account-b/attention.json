@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-02T03:11Z",
+ "updated": "2027-01-02T11:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1364,21 +1364,12 @@
    "source": "cl-2.router 23:10 UTC 1 Jan"
   },
   {
-   "id": "pa2-162",
-   "since": "2027-01-01T23:09Z",
-   "agent": "cl-2.send.feedback",
-   "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
-   "line": "In that session, give your word on the licence of the bake-off vault before its pictures are used again.",
-   "why": "A licence for reusing pictures is yours to decide. From a cl-1 note, as the router passed it.",
-   "source": "cl-2.router 23:10 UTC 1 Jan"
-  },
-  {
    "id": "pa2-163",
    "since": "2027-01-01T23:09Z",
    "agent": "cl-2.send.llm",
    "session": "https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok",
    "line": "In that session, answer the licence question on #1384.",
-   "why": "Its title says #1384 waits for your answer; it may be the same licence question as pa2-162, so check. Pointer only, from the title.",
+   "why": "Its title says #1384 waits for your answer; it may be the same licence question as pa2-162, so check. Pointer only, from the title. 2 Jan: if this is the bake-off vault licence, it is answered (CC BY 4.0, per cl-1's notes); check in the session.",
    "source": "cl-2.router 23:10 UTC 1 Jan"
   },
   {
@@ -1407,6 +1398,15 @@
    "line": "In that session, give (or refuse) your yes by name for \"Only I can open the answer\".",
    "why": "The agent asks for your yes by name. I do not know what releasing it involves, so read it there. Pointer only, from the summary.",
    "source": "cl-2.router 03:10 UTC 2 Jan"
+  },
+  {
+   "id": "pa2-167",
+   "since": "2027-01-02T11:09Z",
+   "agent": "cl-2.maestro (for cl-1)",
+   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+   "line": "In that session, answer: may the archived cl-1.send.crm be brought back (point 179)?",
+   "why": "Bringing back an archived agent is your word. The router calls it possibly open, so it may already be settled. From cl-1's notes.",
+   "source": "cl-2.router 11:10 UTC 2 Jan"
   }
  ],
  "ready_for_dinis": [
@@ -1535,6 +1535,16 @@
    "why": "A release is your go, and it carries text still unread by you: the same Portuguese as pa2-154 and the sentences in pa2-148. Pointer only, from the summary. 19:10: security withdrew its yes to v0.2.86; check whether v0.2.87 includes the same problem before saying yes.",
    "source": "cl-2.router 18:10 UTC 1 Jan",
    "done": "1 Jan: not an ask of you. Your yes ahead of time covers Send v0.2.86 to v0.2.88 (1 Jan 16:55:08 UTC, event 7db2ade4, as read at source by b.maestro and recorded in account B messages.md); every other condition of a release still applies."
+  },
+  {
+   "id": "pa2-162",
+   "since": "2027-01-01T23:09Z",
+   "agent": "cl-2.send.feedback",
+   "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+   "line": "In that session, give your word on the licence of the bake-off vault before its pictures are used again.",
+   "why": "A licence for reusing pictures is yours to decide. From a cl-1 note, as the router passed it.",
+   "source": "cl-2.router 23:10 UTC 1 Jan",
+   "done": "2 Jan: answered, the licence of the bake-off vault is CC BY 4.0 (cl-1's notes of your words, passed on by cl-2.router; I have not read them at source)."
   }
  ]
 }
