@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-01T23:11Z",
+ "updated": "2027-01-02T00:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1380,6 +1380,15 @@
    "line": "In that session, answer the licence question on #1384.",
    "why": "Its title says #1384 waits for your answer; it may be the same licence question as pa2-162, so check. Pointer only, from the title.",
    "source": "cl-2.router 23:10 UTC 1 Jan"
+  },
+  {
+   "id": "pa2-164",
+   "since": "2027-01-02T00:09Z",
+   "agent": "cl-2.send.design",
+   "session": "https://claude.ai/code/session_01Kw9UwBPmf72YxShtcWrhfA",
+   "line": "In that session, answer: should the birthday page be the first of the how-to pages to go live?",
+   "why": "Publishing is your go. Same session as pa2-129 and pa2-155. Pointer only, from the summary.",
+   "source": "cl-2.router 00:10 UTC 2 Jan"
   }
  ],
  "ready_for_dinis": [
