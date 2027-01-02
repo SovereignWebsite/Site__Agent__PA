@@ -2,7 +2,7 @@
  "schema": "pa.attention/0.2",
  "owner": "Dinis Cruz",
  "by": "cl-2.pa@dinis (gen 1)",
- "updated": "2027-01-02T11:11Z",
+ "updated": "2027-01-02T12:11Z",
  "source": "session list page 1 (100 newest of account B; older pages not read), titles and turn summaries as at 14 Dec; b.maestro gen 14's start prompt; account-b messages.md",
  "note": "Summaries are the agents' own words, not checked at source. Each line is typed in the linked session. Oldest first.",
  "needs_dinis": [
@@ -1407,6 +1407,24 @@
    "line": "In that session, answer: may the archived cl-1.send.crm be brought back (point 179)?",
    "why": "Bringing back an archived agent is your word. The router calls it possibly open, so it may already be settled. From cl-1's notes.",
    "source": "cl-2.router 11:10 UTC 2 Jan"
+  },
+  {
+   "id": "pa2-168",
+   "since": "2027-01-02T12:09Z",
+   "agent": "cl-2.send.design",
+   "session": "https://claude.ai/code/session_01Kw9UwBPmf72YxShtcWrhfA",
+   "line": "In that session, answer: should the pages use the Claude and ChatGPT names?",
+   "why": "Naming other companies' products on public pages is your choice. Same session as pa2-164. Pointer only, from the summary.",
+   "source": "cl-2.router 12:10 UTC 2 Jan"
+  },
+  {
+   "id": "pa2-169",
+   "since": "2027-01-02T12:09Z",
+   "agent": "cl-2.google.conductor",
+   "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
+   "line": "In that session, read its lane sentence, then answer: yes, or what should change.",
+   "why": "A lane sets what the agent may do, so it needs your word. It may replace the list ask (pa2-165); check there. Pointer only, from the summary.",
+   "source": "cl-2.router 12:10 UTC 2 Jan"
   }
  ],
  "ready_for_dinis": [
